@@ -3251,6 +3251,46 @@
       "sourceSha256": "c1782385005c0b6bb6b30b94056d5b32f61fa2480f3f0ab6b64cc9482ca5f6fe",
       "derivedSha256": "c8249041d6656ca9124dd00a4a1c2868160495fb9f948e59cbeeaeb38b037a02"
     },
+    "assets/img/derived/news/svo/itogi-osenney-kampanii-2026/comparison-480.webp": {
+      "source": "assets/img/news/svo/itogi-osenney-kampanii-2026/comparison.webp",
+      "sourceSha256": "667e614b66736c033344b1b3ec6318ee17c2a5210ff12c02c65085cbf7691103",
+      "derivedSha256": "1d87210965dfce5d555a255a589d5a401cbc1eedd63e4e05ff442921e5d544a5"
+    },
+    "assets/img/derived/news/svo/itogi-osenney-kampanii-2026/comparison-960.webp": {
+      "source": "assets/img/news/svo/itogi-osenney-kampanii-2026/comparison.webp",
+      "sourceSha256": "667e614b66736c033344b1b3ec6318ee17c2a5210ff12c02c65085cbf7691103",
+      "derivedSha256": "f40aecc68b067b3729d247606f20325c576061f4444c0f386cc8e6282e5b655c"
+    },
+    "assets/img/derived/news/svo/itogi-osenney-kampanii-2026/cover-480.webp": {
+      "source": "assets/img/news/svo/itogi-osenney-kampanii-2026/cover.webp",
+      "sourceSha256": "70d838ec24cf3ba4f86beb812f539aa6c79b3f55a2702f4c96a7361dc7762d17",
+      "derivedSha256": "237c8469e9fdb80f3930be0f90fe6bae988d3346b7bff4f670c8c1a81d90b82f"
+    },
+    "assets/img/derived/news/svo/itogi-osenney-kampanii-2026/cover-960.webp": {
+      "source": "assets/img/news/svo/itogi-osenney-kampanii-2026/cover.webp",
+      "sourceSha256": "70d838ec24cf3ba4f86beb812f539aa6c79b3f55a2702f4c96a7361dc7762d17",
+      "derivedSha256": "fe9383d1b023c78dfbd78f4f5532c57d57dc974713af185259f2d764b14e31a3"
+    },
+    "assets/img/derived/news/svo/itogi-osenney-kampanii-2026/monthly-480.webp": {
+      "source": "assets/img/news/svo/itogi-osenney-kampanii-2026/monthly.webp",
+      "sourceSha256": "398b0dd075e99196b39bb64d38916ceef330fa0f58988dd5fed0897a95de2c2b",
+      "derivedSha256": "5c8873e659dcc6626e21fb65430ec3d593d3447fe90adc9c0a6e4467e00d422a"
+    },
+    "assets/img/derived/news/svo/itogi-osenney-kampanii-2026/monthly-960.webp": {
+      "source": "assets/img/news/svo/itogi-osenney-kampanii-2026/monthly.webp",
+      "sourceSha256": "398b0dd075e99196b39bb64d38916ceef330fa0f58988dd5fed0897a95de2c2b",
+      "derivedSha256": "53f47e02ffa936b34fbb052c31898e11121d0d49a5d3d2dccf6d1ea71f3a135c"
+    },
+    "assets/img/derived/news/svo/itogi-osenney-kampanii-2026/seasons-480.webp": {
+      "source": "assets/img/news/svo/itogi-osenney-kampanii-2026/seasons.webp",
+      "sourceSha256": "28c4d562bcea36a84cce1f6cd7f4172c9380cb12d2d25afde74594f25f904ab2",
+      "derivedSha256": "d85913961ff95bd2978e1ea049acfbcaf3871b6050ae9410854c660fb6fda4cb"
+    },
+    "assets/img/derived/news/svo/itogi-osenney-kampanii-2026/seasons-960.webp": {
+      "source": "assets/img/news/svo/itogi-osenney-kampanii-2026/seasons.webp",
+      "sourceSha256": "28c4d562bcea36a84cce1f6cd7f4172c9380cb12d2d25afde74594f25f904ab2",
+      "derivedSha256": "2e11c72b8c6ff5bd8b6f20b790f75c2f36b87dcb20a1161e9b4ac73c2fa21f13"
+    },
     "assets/img/derived/news/svo/kartasvo-2026-05-19/cover-480.webp": {
       "source": "assets/img/news/svo/kartasvo-2026-05-19/cover.webp",
       "sourceSha256": "2f338769cc8e5f60a81da35f51dd84592cd2e2d423a36f4621c25d04879030d7",
