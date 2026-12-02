@@ -2981,6 +2981,46 @@
       "sourceSha256": "3066c5e3c1984d7b6f6e65d01f3a6151054eab2dda8c5e091c222fb11d090314",
       "derivedSha256": "32e44eaaf0ccb5a78ea377e058db1594aa7256380422b66370a3ff6a2944c9a9"
     },
+    "assets/img/derived/news/reference/pereraschet-otoplenie-lnr/bill-480.webp": {
+      "source": "assets/img/news/reference/pereraschet-otoplenie-lnr/bill.webp",
+      "sourceSha256": "5150ac21617cf1fb11c02c4b4a97b8229df9650ca332c3f5b6471fa9a8675861",
+      "derivedSha256": "f199f3cde57c25c118ada3a59d131ca5f4d62b7f00b6a18cb532ca61fde72008"
+    },
+    "assets/img/derived/news/reference/pereraschet-otoplenie-lnr/bill-960.webp": {
+      "source": "assets/img/news/reference/pereraschet-otoplenie-lnr/bill.webp",
+      "sourceSha256": "5150ac21617cf1fb11c02c4b4a97b8229df9650ca332c3f5b6471fa9a8675861",
+      "derivedSha256": "8e5fb7997fd12582661535299c958f53c51a95e3ee16cff995b6c68be24d678b"
+    },
+    "assets/img/derived/news/reference/pereraschet-otoplenie-lnr/cover-480.webp": {
+      "source": "assets/img/news/reference/pereraschet-otoplenie-lnr/cover.webp",
+      "sourceSha256": "857fa6cfffb069ba73edd3426e52903de3517d16f628f942ddffaf767a960cbe",
+      "derivedSha256": "0c7a35132a355518426099a7d341137a229c94b6c045a8d1727e55acd1742027"
+    },
+    "assets/img/derived/news/reference/pereraschet-otoplenie-lnr/cover-960.webp": {
+      "source": "assets/img/news/reference/pereraschet-otoplenie-lnr/cover.webp",
+      "sourceSha256": "857fa6cfffb069ba73edd3426e52903de3517d16f628f942ddffaf767a960cbe",
+      "derivedSha256": "ba3f18fc6a0e84d8636d47f3454c141d2a1ea51d44de32b9a34b37bb13aacf67"
+    },
+    "assets/img/derived/news/reference/pereraschet-otoplenie-lnr/document-931-480.webp": {
+      "source": "assets/img/news/reference/pereraschet-otoplenie-lnr/document-931.png",
+      "sourceSha256": "d1ded60e003959fdaf029eefd273af9207d6dc03c973f9a162a20b07325559ae",
+      "derivedSha256": "45a185bd74495ab927f40f5c7b530fee5227426617beecae6b938bdfa9576cdd"
+    },
+    "assets/img/derived/news/reference/pereraschet-otoplenie-lnr/radiator-480.webp": {
+      "source": "assets/img/news/reference/pereraschet-otoplenie-lnr/radiator.webp",
+      "sourceSha256": "211fc0eec3fcda1124fdaa271d8524315b4f97cf1b999b5184114232d01b1ff4",
+      "derivedSha256": "6a1cac18ca20aa66be7716cc68c806d638cb32320dcd24c969fe7332b285b57b"
+    },
+    "assets/img/derived/news/reference/pereraschet-otoplenie-lnr/repair-480.webp": {
+      "source": "assets/img/news/reference/pereraschet-otoplenie-lnr/repair.webp",
+      "sourceSha256": "a58d68177aeea1b119a107e883ecc1b9a88efd8464da44ed659c23b7f175a073",
+      "derivedSha256": "b001b44d9ffa31dacf165aa0882ddb4ae83d2ae66859a7bb3d4073705197d82d"
+    },
+    "assets/img/derived/news/reference/pereraschet-otoplenie-lnr/repair-960.webp": {
+      "source": "assets/img/news/reference/pereraschet-otoplenie-lnr/repair.webp",
+      "sourceSha256": "a58d68177aeea1b119a107e883ecc1b9a88efd8464da44ed659c23b7f175a073",
+      "derivedSha256": "ec5498fa10113d779cb276f831d83e085d9b95b405cfa8367a3e47467a000a03"
+    },
     "assets/img/derived/news/reference/poisk-evakuirovannogo-grazhdanskogo/cover-480.webp": {
       "source": "assets/img/news/reference/poisk-evakuirovannogo-grazhdanskogo/cover.webp",
       "sourceSha256": "7b05c140d5a3195fa35827227ac3da0f53c10c0e621f44639e970c5ba7abcee3",

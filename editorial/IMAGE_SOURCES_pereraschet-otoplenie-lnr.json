@@ -1,0 +1,68 @@
+{
+  "article": "pereraschet-otoplenie-lnr",
+  "note": "Четыре фотографии предоставлены пользователем 2 декабря 2026 года без ссылок на оригиналы. География, авторы и лицензии не установлены. Только для редакционного предпросмотра, не для публичной публикации до подтверждения прав. Иллюстрация постановления сохранена.",
+  "images": {
+    "cover": {
+      "filename": "cover.webp",
+      "provided_filename": "scale_1200.webp",
+      "source_url": null,
+      "author": null,
+      "license": null,
+      "rights_status": "unverified",
+      "publication_status": "preview_only",
+      "alt": "Пожилая женщина в платке рядом с электрическим масляным обогревателем",
+      "caption": "Когда центрального отопления не хватает, особенно тяжело приходится пожилым людям. Иллюстративное фото; место и дата съёмки не подтверждены.",
+      "width": 1200,
+      "height": 628,
+      "processing": "WebP; метаданные удалены"
+    },
+    "bill": {
+      "filename": "bill.webp",
+      "provided_filename": "i.webp",
+      "source_url": null,
+      "author": null,
+      "license": null,
+      "rights_status": "unverified",
+      "publication_status": "preview_only",
+      "alt": "Человек держит коммунальную квитанцию рядом с радиатором",
+      "caption": "Проверьте период начисления и корректировку в квитанции. Реквизиты на фотографии скрыты.",
+      "width": 1280,
+      "height": 726,
+      "processing": "WebP; метаданные удалены; печатная область квитанции размыта"
+    },
+    "radiator": {
+      "filename": "radiator.webp",
+      "provided_filename": "fit_960_530_false_crop_1000_562_0_52_q90_3209052_2a3d7b01c7cf5430c91e99776.webp",
+      "source_url": null,
+      "author": null,
+      "license": null,
+      "rights_status": "unverified",
+      "publication_status": "preview_only",
+      "alt": "Руки в вязаных перчатках на радиаторе отопления",
+      "caption": "Даже тёплая батарея не гарантирует нормативную температуру воздуха в комнате.",
+      "width": 960,
+      "height": 530,
+      "processing": "WebP; метаданные удалены"
+    },
+    "repair": {
+      "filename": "repair.webp",
+      "provided_filename": "i-1-5-1536x1152.webp",
+      "source_url": null,
+      "author": null,
+      "license": null,
+      "rights_status": "unverified",
+      "publication_status": "preview_only",
+      "alt": "Рабочий и экскаватор рядом с трубами на городской улице",
+      "caption": "Работы на коммунальных сетях. Иллюстративное фото; место, дата и причина работ не установлены.",
+      "width": 1280,
+      "height": 960,
+      "processing": "WebP; метаданные удалены"
+    },
+    "document": {
+      "filename": "document-931.png",
+      "source_url": "https://publication.pravo.gov.ru/document/0001202607270025",
+      "kind": "official_document_fragment",
+      "archive_path": "assets/img/news/reference/zashchita-prav-lnr/postanovlenie-931.png"
+    }
+  }
+}
