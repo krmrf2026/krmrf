@@ -396,7 +396,9 @@ const syncPublicationMetadata = (html, item, buildDate) => {
         ? 'Материал сохранён для истории и не является действующей инструкцией.'
         : item.type === 'dossier'
           ? 'Досье отражает сведения на указанные даты. Новые сведения и уточнения добавляются по мере появления.'
-          : 'Сведения приведены на даты, указанные в материале. Правила, условия и контакты могут измениться; перед обращением сверяйте их с официальными источниками.';
+          : item.type === 'guide' && /<article\b[^>]*class="[^"]*\bguide-compact\b/.test(updated)
+            ? 'Правила и контакты могут измениться. Сверяйте их с официальными источниками.'
+            : 'Сведения приведены на даты, указанные в материале. Правила, условия и контакты могут измениться; перед обращением сверяйте их с официальными источниками.';
     const note = item.reviewNote;
     const noteHtml = note ? `<p><strong>Дополнение от <time datetime="${escapeHtml(note.date)}">${escapeHtml(formatDate(note.date))}</time>.</strong> ${escapeHtml(note.text)} <a href="${escapeHtml(note.url)}" data-source="" rel="noopener noreferrer" target="_blank">${escapeHtml(note.label)}</a>.</p>` : '';
     const block = `<!-- KRM GUIDE STATUS START --><aside class="guide-status ${statusClass}" ${reviewAttrs(item)} aria-label="Редакционная информация"><p><strong>${heading}</strong></p><p>${escapeHtml(statusText)}${pending && !inactive ? ` Последняя сверка источников: ${escapeHtml(formatDate(item.reviewedAt))}.` : ''}</p>${noteHtml}</aside><!-- KRM GUIDE STATUS END -->`;

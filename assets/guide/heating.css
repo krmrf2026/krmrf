@@ -1,0 +1,33 @@
+/* Compact, opt-in guide layout. Other publications keep the shared template. */
+.guide-compact .article-title{font-size:clamp(1.8rem,1.3rem + 1.5vw,2.65rem);line-height:1.15;margin-bottom:.55rem}
+.guide-compact .article-meta{padding:.4rem 0;margin:0 0 .55rem;font-size:.85rem}
+.guide-compact .guide-status{margin:.45rem 0 .7rem;padding:.45rem .65rem;font-size:.82rem;line-height:1.4}
+.guide-compact .article-quick-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem;margin:.7rem 0}
+.guide-compact .article-quick-links .button,.guide-form-actions .button{font-size:.9rem;text-align:center;padding:.45rem .5rem;min-height:44px;line-height:1.3}
+.guide-compact .guide-summary{margin:.9rem 0;padding:.85rem 1rem}
+.guide-compact .guide-summary h2{font-size:1.35rem;margin:0 0 .5rem}
+.guide-compact .guide-summary ul{margin:0;padding-left:1.15rem}
+.guide-compact .guide-summary li{margin:.35rem 0}
+.guide-compact .article-toc{margin:1rem 0;padding:.75rem 1rem}
+.guide-compact .article-toc summary{cursor:pointer;min-height:44px;padding:.5rem 0;margin:0!important}
+.guide-compact .article-toc ol{padding-top:.5rem}
+.guide-compact .article-toc a{display:inline-block;padding:.25rem 0}
+.guide-compact .article-figure img{height:auto}
+.guide-compact .article-cover img{height:auto}
+.guide-form-actions{display:flex;flex-wrap:wrap;gap:.5rem}
+.guide-form-actions [hidden]{display:none!important}
+.guide-copy-status:empty{display:none}
+.guide-back{font-size:.9rem}
+.guide-compact :is(h1,h2,nav[id]){scroll-margin-top:1rem}
+.guide-compact .guide-phones a{white-space:nowrap}
+@media(max-width:700px){
+  .guide-compact .guide-phones tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0;margin-bottom:.55rem}
+  .guide-compact .guide-phones td{padding:.4rem .55rem;border:0;font-size:.85rem;min-width:0}
+  .guide-compact .guide-phones td:first-child{grid-column:1/-1;font-weight:800;border-bottom:1px solid var(--color-border)}
+  .guide-compact .guide-phones td::before{display:none}
+  .guide-compact .guide-phones td a{display:inline-block;white-space:normal;min-height:44px;padding:.55rem 0}
+  .guide-compact .guide-phones td:nth-child(2)::before,.guide-compact .guide-phones td:nth-child(3)::before{display:block;font-size:.68rem;text-transform:none;letter-spacing:0}
+}
+@media(max-width:380px){.guide-compact .guide-phones tr{grid-template-columns:1fr}.guide-compact .guide-phones td:first-child{grid-column:1}}
+@media print{.guide-compact .article-quick-links,.guide-form-actions,.guide-copy-status,.guide-back{display:none!important}}
+@media(max-width:700px){.guide-compact{padding:1rem}.guide-compact .article-title{font-size:clamp(1.65rem,7vw,1.85rem)}.guide-compact .guide-status{margin:.3rem 0 .5rem}.guide-compact .article-meta{margin-bottom:.3rem}}

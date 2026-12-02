@@ -46,6 +46,16 @@ if (statisticsJs.reduce((s, file) => s + gzipSize(file), 0) > 6000) errors.push(
 if (statisticsCss.reduce((s, file) => s + size(file), 0) > 3000) errors.push('Статистика карты: CSS превысил 3000 байт.');
 if (size('data/map-statistics.json') > 5000000) errors.push('Статистика карты: JSON превысил 5 МБ.');
 
+// Page-local guide assets are not loaded by the shared layout. Bound them separately.
+for (const [file, rawLimit, gzipLimit] of [
+  ['assets/guide/heating.css', 4500, 1500],
+  ['assets/guide/heating.js', 2200, 900]
+]) {
+  if (fs.existsSync(path.join(ROOT, file)) && (size(file) > rawLimit || gzipSize(file) > gzipLimit)) {
+    errors.push(`${file}: превышен отдельный бюджет практической памятки`);
+  }
+}
+
 const runtimeJs = jsFiles.map(file => fs.readFileSync(path.join(ROOT, file), 'utf8')).join('\n');
 if (/fetch\(['"]\/data\/pages\.json/.test(runtimeJs)) errors.push('Клиентский JavaScript не должен загружать data/pages.json.');
 if (/cache\s*:\s*['"]no-store['"]/.test(runtimeJs)) errors.push('Клиентский JavaScript содержит cache: no-store.');
