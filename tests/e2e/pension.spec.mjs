@@ -14,6 +14,9 @@ for (const width of [320,390,768,1440]) {
     await expect(page.locator('#guide-toc details')).toHaveAttribute('open','');
     await page.locator('.article-quick-links a[href="#application"]').click();
     await expect(page).toHaveURL(/#application$/);
+    await expect(page.locator('article img')).toHaveCount(2);
+    await expect(page.locator('.article-cover img')).toHaveAttribute('src', /cover-pension\.webp$/);
+    expect(await page.locator('.article-cover img').evaluate(async e=>{await e.decode();return e.naturalWidth/e.naturalHeight;})).toBeGreaterThan(1.8);
     for (const img of await page.locator('article img').all()) {
       await img.scrollIntoViewIfNeeded();
       expect(await img.evaluate(async e=>{await e.decode();return e.naturalWidth;})).toBeGreaterThan(0);

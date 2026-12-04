@@ -8,3 +8,6 @@
 .pension-result{font-size:clamp(1.35rem,5vw,2rem);font-weight:800;font-variant-numeric:tabular-nums;color:#214e40}
 .pension-guide #application-text{overflow-wrap:anywhere}
 @media print{body.pension-print .site-header,body.pension-print .site-footer,body.pension-print .breadcrumbs-wrap,body.pension-print .skip-link,body.pension-print .pension-guide > :not(#application-section),body.pension-print #application-section > :not(#application-text){display:none!important}body.pension-print .content-card,body.pension-print .container,body.pension-print #application-text{width:auto!important;max-width:none!important;margin:0!important;padding:0!important;border:0!important;box-shadow:none!important;background:#fff!important;color:#000!important}body.pension-print #application-text p{font-size:11pt;line-height:1.35;break-inside:avoid}}
+
+/* Full-bleed neutral editorial cover, no padded document scan. */
+.pension-guide .article-cover img{display:block;width:100%;height:auto;aspect-ratio:1200/628;object-fit:cover}
