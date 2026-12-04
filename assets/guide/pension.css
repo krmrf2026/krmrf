@@ -1,0 +1,10 @@
+/* Pension guide only; the established compact template remains unchanged. */
+.pension-guide .article-title{max-width:28ch}
+.pension-guide .article-figure img{max-height:490px;object-fit:contain;background:#f4f1eb}
+.pension-calculator [hidden],.pension-guide [hidden]{display:none!important}
+.pension-calculator label{display:block;font-weight:700;margin-bottom:.5rem}
+.pension-calculator input{box-sizing:border-box;min-height:44px;width:100%;max-width:15rem;padding:.65rem .8rem;border:1px solid #718477;border-radius:6px;background:#fff;color:#202621;font:inherit}
+.pension-calculator input:focus-visible{outline:2px solid #214e40;outline-offset:3px}
+.pension-result{font-size:clamp(1.35rem,5vw,2rem);font-weight:800;font-variant-numeric:tabular-nums;color:#214e40}
+.pension-guide #application-text{overflow-wrap:anywhere}
+@media print{body.pension-print .site-header,body.pension-print .site-footer,body.pension-print .breadcrumbs-wrap,body.pension-print .skip-link,body.pension-print .pension-guide > :not(#application-section),body.pension-print #application-section > :not(#application-text){display:none!important}body.pension-print .content-card,body.pension-print .container,body.pension-print #application-text{width:auto!important;max-width:none!important;margin:0!important;padding:0!important;border:0!important;box-shadow:none!important;background:#fff!important;color:#000!important}body.pension-print #application-text p{font-size:11pt;line-height:1.35;break-inside:avoid}}

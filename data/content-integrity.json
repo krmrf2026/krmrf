@@ -2,7 +2,7 @@
   "schema": "krmrf-content-integrity-v2",
   "pages": {
     "/assessment/2026-10-25/": "442a6243f4cf6932a14aa39d8ec8c85e8da28b1072cf78e255496ec5d6e4c345",
-    "/news/reference/zashchita-prav-lnr/": "6111f01a16c4281f59e9a504af7f865f7bf11c84a83ee22a1bfc1226b45c1306",
+    "/news/reference/zashchita-prav-lnr/": "c4ed9620732b54e3a37b12d13a870e9a7ff68cb42626679604014562c6bae0f4",
     "/news/svo/svo-2026-10-21/": "6f0f2f1e3d84a4f61f5717ab01847a32c3c2867573b852a796f9360d26a39de7",
     "/news/civilian-impact/propavshie-na-svo/": "a95b4112fde63a8a1200b75b8397ae5968e962fe1f8f18d3c554a69f4d2a95a6",
     "/assessment/2026-10-11/": "73ce7d74db044a6695a448887a66a35d5412c821d4e9c21165f227b1714eadb1",
@@ -113,10 +113,11 @@
     "/news/kremennaya/krm-2026-11-18/": "71e0a6e8e3b890cedd593756fa9f09d16df7465a5d4b172575b24e6d1844fd73",
     "/assessment/2026-11-22/": "f67195a0faae26b2ba5f576a6416e665256825accc5e8da08a266eb3dbfe5660",
     "/war-crimes/yubileynoe-2026-11-20/": "ae6dcf20bd3a60f25070d96715a38966bc17415b0f867cbc2b41d0e9b33f6262",
-    "/news/reference/subsidii-kompensatsii-zhku-lnr/": "b5dadeb105cd755353612cb16c4f5ad85a0721c3e072f2f595395e9b37b58e5e",
+    "/news/reference/subsidii-kompensatsii-zhku-lnr/": "7e46a614df87b424d24b7e1a4e100a638298778e7c1316c89b17fade3e1fd2b1",
     "/news/reference/utrachennoye-zhilyo-lnr-261-26/": "14cc2759dd3fedd13e03149801b1a5f6e6e44604bcf27be1f5333f4ec283368c",
     "/assessment/2026-11-29/": "bea7f61ba05e89014a03e49b0cba7f6c5d397651c7c1f521fd6d926d47894b51",
     "/news/svo/itogi-osenney-kampanii-2026/": "901090dbeeecf5b93bf1d5bfc34484726db87651638f0d68bb2a4fd0aaf21758",
-    "/news/reference/pereraschet-otoplenie-lnr/": "4f38861749581539918de03e06d3cab48fbf22ce2a5ee613bac9a13ec5250d76"
+    "/news/reference/pereraschet-otoplenie-lnr/": "4f38861749581539918de03e06d3cab48fbf22ce2a5ee613bac9a13ec5250d76",
+    "/news/reference/pensiya-stazh-lnr/": "f75a95c797adf909fca322af287c8a61f5c4cd249ff59a0d6fa08e35341a54a7"
   }
 }

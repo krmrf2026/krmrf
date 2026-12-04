@@ -49,7 +49,9 @@ if (size('data/map-statistics.json') > 5000000) errors.push('Статистик�
 // Page-local guide assets are not loaded by the shared layout. Bound them separately.
 for (const [file, rawLimit, gzipLimit] of [
   ['assets/guide/heating.css', 4500, 1500],
-  ['assets/guide/heating.js', 2200, 900]
+  ['assets/guide/heating.js', 2200, 900],
+  ['assets/guide/pension.css', 3500, 1500],
+  ['assets/guide/pension.js', 3000, 1500]
 ]) {
   if (fs.existsSync(path.join(ROOT, file)) && (size(file) > rawLimit || gzipSize(file) > gzipLimit)) {
     errors.push(`${file}: превышен отдельный бюджет практической памятки`);

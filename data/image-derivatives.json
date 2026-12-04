@@ -2981,6 +2981,41 @@
       "sourceSha256": "3066c5e3c1984d7b6f6e65d01f3a6151054eab2dda8c5e091c222fb11d090314",
       "derivedSha256": "32e44eaaf0ccb5a78ea377e058db1594aa7256380422b66370a3ff6a2944c9a9"
     },
+    "assets/img/derived/news/reference/pensiya-stazh-lnr/archive-480.webp": {
+      "source": "assets/img/news/reference/pensiya-stazh-lnr/archive.webp",
+      "sourceSha256": "3651d14124c2789391e1e18528c109f76512382f891c137b33e2ebf5e815695d",
+      "derivedSha256": "53c2f8911673805d61a5490fdf0631099e3fe4e768a3ee2e9495ffb7005dd87c"
+    },
+    "assets/img/derived/news/reference/pensiya-stazh-lnr/archive-960.webp": {
+      "source": "assets/img/news/reference/pensiya-stazh-lnr/archive.webp",
+      "sourceSha256": "3651d14124c2789391e1e18528c109f76512382f891c137b33e2ebf5e815695d",
+      "derivedSha256": "fdd9ff08461e1fcc68e16313637731b2752fefea846af1f87a638f49111efcb2"
+    },
+    "assets/img/derived/news/reference/pensiya-stazh-lnr/cover-480.webp": {
+      "source": "assets/img/news/reference/pensiya-stazh-lnr/cover.webp",
+      "sourceSha256": "39a804a9babcdd76dd02b4d67c98ef5df2f594ece29406c6307910996b36bb58",
+      "derivedSha256": "1356c6257aa7a1472cef103b6cee5a703c11ef02186f66babdc0dbfab46b45ac"
+    },
+    "assets/img/derived/news/reference/pensiya-stazh-lnr/cover-960.webp": {
+      "source": "assets/img/news/reference/pensiya-stazh-lnr/cover.webp",
+      "sourceSha256": "39a804a9babcdd76dd02b4d67c98ef5df2f594ece29406c6307910996b36bb58",
+      "derivedSha256": "4c42f3176189d11867008390f780975bb595e18e6304538cea5aa25ed82f10c3"
+    },
+    "assets/img/derived/news/reference/pensiya-stazh-lnr/mine-480.webp": {
+      "source": "assets/img/news/reference/pensiya-stazh-lnr/mine.webp",
+      "sourceSha256": "403e4a5c6ac522230a467fc39a3822fa51e253d0e4c8c88eba80bdf5551b2f32",
+      "derivedSha256": "b98d284f8e7e3b42b69df3942149736f8d279e6a96bbdda0bc660518a372b22d"
+    },
+    "assets/img/derived/news/reference/pensiya-stazh-lnr/mine-960.webp": {
+      "source": "assets/img/news/reference/pensiya-stazh-lnr/mine.webp",
+      "sourceSha256": "403e4a5c6ac522230a467fc39a3822fa51e253d0e4c8c88eba80bdf5551b2f32",
+      "derivedSha256": "72b66746eece25cca4c78dee9dc8517f62dce8faba8d798e4d1c5c67ea257445"
+    },
+    "assets/img/derived/news/reference/pensiya-stazh-lnr/ukrainian-book-480.webp": {
+      "source": "assets/img/news/reference/pensiya-stazh-lnr/ukrainian-book.webp",
+      "sourceSha256": "5a2b73b391c9b0a9ee8c48a2f13cdb328b8117565099dfd92fbbcc706abf6ecd",
+      "derivedSha256": "0c7d89cb1fe4b8305494deb3bb0c792d5717bd787f6e4c76e96ad88eda27f0ee"
+    },
     "assets/img/derived/news/reference/pereraschet-otoplenie-lnr/bill-480.webp": {
       "source": "assets/img/news/reference/pereraschet-otoplenie-lnr/bill.webp",
       "sourceSha256": "5150ac21617cf1fb11c02c4b4a97b8229df9650ca332c3f5b6471fa9a8675861",
