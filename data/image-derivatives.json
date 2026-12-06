@@ -1686,6 +1686,56 @@
       "sourceSha256": "9d1d65bbf0b44bc0fd013de2d7071b99cafa440303c1d781884d0f0a8f5ebafe",
       "derivedSha256": "9445a988b5fbe145ad1c5e8e7917c2c9595d749c07428fff0bbc44b4ea0e1181"
     },
+    "assets/img/derived/assessment/2026-12-06/borovaya-480.webp": {
+      "source": "assets/img/assessment/2026-12-06/borovaya.webp",
+      "sourceSha256": "6b398acc918cb56a51cad276216139fd1b3191475fa1b93e83184f527ce927b9",
+      "derivedSha256": "2a41b6af9733b5db189e9667227069c1751975c71451c95afbb6887934a91392"
+    },
+    "assets/img/derived/assessment/2026-12-06/borovaya-960.webp": {
+      "source": "assets/img/assessment/2026-12-06/borovaya.webp",
+      "sourceSha256": "6b398acc918cb56a51cad276216139fd1b3191475fa1b93e83184f527ce927b9",
+      "derivedSha256": "2a18bd1cab1c46e8190589312e4bbd20aa3c7c1ec05e6a854722d52ac5a0ff04"
+    },
+    "assets/img/derived/assessment/2026-12-06/cover-480.webp": {
+      "source": "assets/img/assessment/2026-12-06/cover.webp",
+      "sourceSha256": "1886cb79e2d00f51ec4db1fbf0bda191c1967af761c4c2da322ff33bf3b02710",
+      "derivedSha256": "60d73c02c2437c1f029a224dcdccdada3645307930e1d942a3e696f33c0a43df"
+    },
+    "assets/img/derived/assessment/2026-12-06/cover-960.webp": {
+      "source": "assets/img/assessment/2026-12-06/cover.webp",
+      "sourceSha256": "1886cb79e2d00f51ec4db1fbf0bda191c1967af761c4c2da322ff33bf3b02710",
+      "derivedSha256": "167ada421401aa9e942d78fa255e6005206a7bad32aaf5bc0c9dde6a23299da0"
+    },
+    "assets/img/derived/assessment/2026-12-06/krasnyi-liman-480.webp": {
+      "source": "assets/img/assessment/2026-12-06/krasnyi-liman.webp",
+      "sourceSha256": "70891ce591a7302a717712859d30e706fe75e885ba7d66f796a555c74f3d10db",
+      "derivedSha256": "b494d0917c69eb89913c193fe3d3fea595aabfe4b89bc4b13b896beec8bcd923"
+    },
+    "assets/img/derived/assessment/2026-12-06/krasnyi-liman-960.webp": {
+      "source": "assets/img/assessment/2026-12-06/krasnyi-liman.webp",
+      "sourceSha256": "70891ce591a7302a717712859d30e706fe75e885ba7d66f796a555c74f3d10db",
+      "derivedSha256": "209aa6df4b4ac272941d0e68475b0407dc2feea7935e7ee2d27a935525ecd79a"
+    },
+    "assets/img/derived/assessment/2026-12-06/kupyansk-480.webp": {
+      "source": "assets/img/assessment/2026-12-06/kupyansk.webp",
+      "sourceSha256": "bfb250862037767bfe6cdf8c33f47458e53488e97a4a8df81a64c7effdb1e91e",
+      "derivedSha256": "5f0074f534bea05157dcb1b52e1261e2e393828c07f11472aeae2f18a59d0ce4"
+    },
+    "assets/img/derived/assessment/2026-12-06/kupyansk-960.webp": {
+      "source": "assets/img/assessment/2026-12-06/kupyansk.webp",
+      "sourceSha256": "bfb250862037767bfe6cdf8c33f47458e53488e97a4a8df81a64c7effdb1e91e",
+      "derivedSha256": "afba6d70a16b59b6c11c4185398f94dc87aab124cfeca8027cddae4f26e51264"
+    },
+    "assets/img/derived/assessment/2026-12-06/slavyansk-480.webp": {
+      "source": "assets/img/assessment/2026-12-06/slavyansk.webp",
+      "sourceSha256": "c2e11e00b555ce251fa4fc9d555f1db80cc7726b62dec1d045df26599e01049f",
+      "derivedSha256": "1115e730766cf17bcf3ffdc88f40c798d3054bc612e953129112c645ca7aa1b4"
+    },
+    "assets/img/derived/assessment/2026-12-06/slavyansk-960.webp": {
+      "source": "assets/img/assessment/2026-12-06/slavyansk.webp",
+      "sourceSha256": "c2e11e00b555ce251fa4fc9d555f1db80cc7726b62dec1d045df26599e01049f",
+      "derivedSha256": "94584202a90431e1b61b3e7eeccdee8a9c7343050b973b9229078c6dca06ee6c"
+    },
     "assets/img/derived/news/civilian-impact/bpla-lnr-2026-05-27/cover-480.webp": {
       "source": "assets/img/news/civilian-impact/bpla-lnr-2026-05-27/cover.webp",
       "sourceSha256": "06b48671dfcb9db79fa565cd5a1658e898422fec7c5ed2d0fcfaa2a00133414d",
