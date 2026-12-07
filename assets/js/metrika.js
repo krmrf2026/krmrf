@@ -13,7 +13,7 @@
   window.ym.l ||= Date.now();
   if (!document.querySelector(`script[src="${tag}"]`)) {
     const script = document.createElement('script');
-    script.async = true; script.src = tag; document.head.appendChild(script);
+    script.async = true; script.referrerPolicy = 'no-referrer'; script.src = tag; document.head.appendChild(script);
   }
   window.ym(ID, 'init', { ssr: true, webvisor: false, clickmap: false, accurateTrackBounce: true, trackLinks: true });
 

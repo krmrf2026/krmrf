@@ -65,11 +65,11 @@ test('Публичная отметка не обещает актуальнос
   assert.match(label({ ...m, status: 'superseded' }, '2026-11-26'), /заменён/);
 });
 
-const simulate = (entry, referrer = '') => {
+const simulate = (entry, referrer = '', initialState = { retained: true }) => {
   const location = new URL(entry);
   const events = [];
   const window = { location };
-  const history = { state: { retained: true }, replaceState(state, title, next) { this.state = state; location.href = next; } };
+  const history = { state: initialState, replaceState(state, title, next) { this.state = state; location.href = next; } };
   const document = { referrer, documentElement: { classList: { replace() {} } },
     querySelector: () => null, createElement: () => ({}), head: { appendChild: tag => events.push(tag.src) },
     addEventListener() {} };
@@ -86,6 +86,12 @@ test('Ссылка с текстом очищена до счётчика. Ка�
     assert.doesNotMatch(read(route + '/index.html'), /analytics-noscript-pixel/);
   }
   assert.equal(simulate('https://krmrf.ru/reference/', 'https://krmrf.ru/search/?q=test').events.length, 0);
+  for (const route of ['search', 'archive']) {
+    const reload = simulate('https://krmrf.ru/' + route + '/?utm_source=max', '', { q: 'private-marker' });
+    assert.equal(reload.window.KRMPrivateEntry, true);
+    assert.deepEqual(reload.events, []);
+    assert.equal(reload.history.state.q, 'private-marker');
+  }
   const ordinary = simulate('https://krmrf.ru/search/?utm_source=telegram');
   assert.equal(ordinary.events.length, 1);
   assert.equal(ordinary.window.ym.a[0][1], 'init');

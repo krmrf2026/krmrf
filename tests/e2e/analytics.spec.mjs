@@ -117,7 +117,7 @@ test('общая ссылка восстанавливает запрос до �
     expect(await calls(page)).toEqual([]);
     await page.reload();
     await expect(page.locator(route === 'search' ? '#site-search-input' : '#archive-search')).toHaveValue('marker-e2e');
-    expect(JSON.stringify(await calls(page))).not.toContain('marker-e2e');
+    expect(await calls(page)).toEqual([]);
   }
   expect(sent.every(url => !url.includes('marker-e2e'))).toBe(true);
 });

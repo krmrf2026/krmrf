@@ -1,7 +1,7 @@
 {
   "name": "krmrf-static-archive",
   "private": true,
-  "version": "2026.11.23-r28",
+  "version": "2026.12.07-r29",
   "type": "module",
   "scripts": {
     "build": "node tools/review-guides.mjs --sync-status && node tools/map-history.mjs && node tools/map-statistics.mjs && node tools/build.mjs && node tools/publish-links.mjs",

@@ -34,7 +34,17 @@ jobs:
       - run: npx playwright install --with-deps chromium
       - run: npm run check
       - name: Record public file checksums
-        run: (cd dist && find . -type f -print0 | LC_ALL=C sort -z | xargs -0 sha256sum) > .cache/public-sha256.txt
+        shell: bash
+        run: |
+          set -euo pipefail
+          (cd dist && find . -type f -print0 | LC_ALL=C sort -z | xargs -0 sha256sum) > .cache/public-sha256.txt
+          (cd dist && sha256sum --quiet -c ../.cache/public-sha256.txt)
+          {
+            printf 'source_sha=%s\n' "$(git rev-parse HEAD)"
+            printf 'run_id=%s\nrun_attempt=%s\n' "$GITHUB_RUN_ID" "$GITHUB_RUN_ATTEMPT"
+            printf 'node=%s\nnpm=%s\n' "$(node -v)" "$(npm -v)"
+            printf 'manifest_sha256=%s\n' "$(sha256sum .cache/public-sha256.txt | cut -d ' ' -f 1)"
+          } > .cache/build-identity.txt
       - name: Save QA evidence
         if: always()
         uses: actions/upload-artifact@v4
@@ -43,8 +53,9 @@ jobs:
           path: |
             .cache/qa-last.log
             .cache/public-sha256.txt
+            .cache/build-identity.txt
           include-hidden-files: true
-          retention-days: 30
+          retention-days: 90
           if-no-files-found: error
       - name: Prepared publication links
         run: node tools/publish-links.mjs --summary >> "$GITHUB_STEP_SUMMARY"
