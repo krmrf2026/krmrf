@@ -143,7 +143,8 @@
     "itogi-osenney-kampanii-2026": "itogi-osenney-kampanii-2026",
     "pereraschet-otoplenie-lnr": "pereraschet-otoplenie-lnr",
     "pensiya-stazh-lnr": "pensiya-stazh-lnr",
-    "assessment-2026-12-06": "assessment-2026-12-06"
+    "assessment-2026-12-06": "assessment-2026-12-06",
+    "krm-2026-12-09": "krm-2026-12-09"
   },
   "notes": "Existing campaigns preserve the previous generator URL slug. New publication campaigns use immutable metadata id. Keep old ids and overrides after URL changes."
 }

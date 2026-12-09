@@ -2471,6 +2471,56 @@
       "sourceSha256": "c16356fc9bda609ed06bbd4175f83a844338ae0e1c15d55849815fb832534126",
       "derivedSha256": "c798944ee44b336e11dc72f2fa59b68ae0cbeb86410c6e4c97eb42bdc16656f7"
     },
+    "assets/img/derived/news/kremennaya/krm-2026-12-09/cover-480.webp": {
+      "source": "assets/img/news/kremennaya/krm-2026-12-09/cover.webp",
+      "sourceSha256": "84d462aa65e844711a8308740f85585872e0a3cd8c863188f1a70df706337408",
+      "derivedSha256": "5df38f3465c0294622f6564be2678d1451554e03b6e56d7ad5863e5acc49ade5"
+    },
+    "assets/img/derived/news/kremennaya/krm-2026-12-09/cover-960.webp": {
+      "source": "assets/img/news/kremennaya/krm-2026-12-09/cover.webp",
+      "sourceSha256": "84d462aa65e844711a8308740f85585872e0a3cd8c863188f1a70df706337408",
+      "derivedSha256": "0bf5f0756090b54f6e9d5d55fbc250ccdfc33ed086bc59be02618319e06edc02"
+    },
+    "assets/img/derived/news/kremennaya/krm-2026-12-09/electricians-480.webp": {
+      "source": "assets/img/news/kremennaya/krm-2026-12-09/electricians.webp",
+      "sourceSha256": "1847ae876a7856e4dcdb0294c4a01e4b7a8ffd8246d3301ec803e0c0f5faedd0",
+      "derivedSha256": "57e72c6aa3d9d96b74474d1a9f778ff9f9c9325aacc501f7842fb82401b1e6f6"
+    },
+    "assets/img/derived/news/kremennaya/krm-2026-12-09/electricians-960.webp": {
+      "source": "assets/img/news/kremennaya/krm-2026-12-09/electricians.webp",
+      "sourceSha256": "1847ae876a7856e4dcdb0294c4a01e4b7a8ffd8246d3301ec803e0c0f5faedd0",
+      "derivedSha256": "c083c68379ab8c2cdd0c7586eedc4528f7a69203f9123d964984b6c99928a3d1"
+    },
+    "assets/img/derived/news/kremennaya/krm-2026-12-09/football-480.webp": {
+      "source": "assets/img/news/kremennaya/krm-2026-12-09/football.webp",
+      "sourceSha256": "bf75be5c5938203661e7db3147deba1363ddcb353e2c65994a53e71d3def478a",
+      "derivedSha256": "5e7a6527ed85ceaf880a2b175a3e9aebd4da08f7fcf414c6da9fa29543658559"
+    },
+    "assets/img/derived/news/kremennaya/krm-2026-12-09/football-960.webp": {
+      "source": "assets/img/news/kremennaya/krm-2026-12-09/football.webp",
+      "sourceSha256": "bf75be5c5938203661e7db3147deba1363ddcb353e2c65994a53e71d3def478a",
+      "derivedSha256": "488ef86a590c1a1cbcba5a4226834179e6fa555a70d258df91ce49af9c0be67f"
+    },
+    "assets/img/derived/news/kremennaya/krm-2026-12-09/water-trench-480.webp": {
+      "source": "assets/img/news/kremennaya/krm-2026-12-09/water-trench.webp",
+      "sourceSha256": "ac3e1b22c8412fceb0a0a05f5fa2e7f02a99008aff037928e7277d9a06624ba1",
+      "derivedSha256": "0cca8d38d4709ef437a0c9c0a24a037d825f8a9fc8f0cbc9d46ba9ada9d3423c"
+    },
+    "assets/img/derived/news/kremennaya/krm-2026-12-09/water-trench-960.webp": {
+      "source": "assets/img/news/kremennaya/krm-2026-12-09/water-trench.webp",
+      "sourceSha256": "ac3e1b22c8412fceb0a0a05f5fa2e7f02a99008aff037928e7277d9a06624ba1",
+      "derivedSha256": "4cd7db86bf9f189d8204c8c17aee190e6eec48e24133ecccc977c556155ae0b4"
+    },
+    "assets/img/derived/news/kremennaya/krm-2026-12-09/water-well-480.webp": {
+      "source": "assets/img/news/kremennaya/krm-2026-12-09/water-well.webp",
+      "sourceSha256": "6f768a5881007310c993d77957c2d3781029f72b1ba6681d7616d35746b579a7",
+      "derivedSha256": "0b7651b8a1ea5f4966c682c14b16bc9ed4045170a3e21cbca3afb39fbb6a283a"
+    },
+    "assets/img/derived/news/kremennaya/krm-2026-12-09/water-well-960.webp": {
+      "source": "assets/img/news/kremennaya/krm-2026-12-09/water-well.webp",
+      "sourceSha256": "6f768a5881007310c993d77957c2d3781029f72b1ba6681d7616d35746b579a7",
+      "derivedSha256": "b4ef3d1104793efdf351d7abf1767fe5dda24e84569c7bbd3f42bb0422e84933"
+    },
     "assets/img/derived/news/kremennaya/krm-23-03-2026/city-480.webp": {
       "source": "assets/img/news/kremennaya/krm-23-03-2026/city.webp",
       "sourceSha256": "f8ad956285f69bc11c1f04b2fafc71440b97debcb29ffeb3746e3bd457102c2d",
