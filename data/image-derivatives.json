@@ -2936,6 +2936,46 @@
       "sourceSha256": "1b4f538e536877ca3267fd875cd10fcee027f6543fa5add9d240f3b44ae02ebf",
       "derivedSha256": "0636c5e82c9be6a8c06a710d98fcd3a0428aaf401c2bd64a5c64cfb7476c5106"
     },
+    "assets/img/derived/news/reference/kadastrovaya-ocenka-nedvizhimosti-lnr/apartment-damage-480.webp": {
+      "source": "assets/img/news/reference/kadastrovaya-ocenka-nedvizhimosti-lnr/apartment-damage.webp",
+      "sourceSha256": "3cbc16297529a0c6c7858b63214024a972d443a8d5dfbd31537937ced78a6939",
+      "derivedSha256": "e6322dce2f91744170614b5e5fdbe04ccb1727e3288496c49fd0d603f1cf480b"
+    },
+    "assets/img/derived/news/reference/kadastrovaya-ocenka-nedvizhimosti-lnr/apartment-damage-960.webp": {
+      "source": "assets/img/news/reference/kadastrovaya-ocenka-nedvizhimosti-lnr/apartment-damage.webp",
+      "sourceSha256": "3cbc16297529a0c6c7858b63214024a972d443a8d5dfbd31537937ced78a6939",
+      "derivedSha256": "7c73233fc5f7a65fe41c9b931326532734ae70096d049045048707329d368e98"
+    },
+    "assets/img/derived/news/reference/kadastrovaya-ocenka-nedvizhimosti-lnr/cover-480.webp": {
+      "source": "assets/img/news/reference/kadastrovaya-ocenka-nedvizhimosti-lnr/cover.webp",
+      "sourceSha256": "e75c6c1ad4d4662cfb09a855b4aa6f51d583727e79775bd12dfa1d4f59294427",
+      "derivedSha256": "2e3d4885a381b9653693d462b541ede2a53113892967b47b20e3aeea9a003bd8"
+    },
+    "assets/img/derived/news/reference/kadastrovaya-ocenka-nedvizhimosti-lnr/cover-960.webp": {
+      "source": "assets/img/news/reference/kadastrovaya-ocenka-nedvizhimosti-lnr/cover.webp",
+      "sourceSha256": "e75c6c1ad4d4662cfb09a855b4aa6f51d583727e79775bd12dfa1d4f59294427",
+      "derivedSha256": "3a3fc5b79833e231c78ac07ad66f534504f9013c2b7d7b4f035a2952809905e0"
+    },
+    "assets/img/derived/news/reference/kadastrovaya-ocenka-nedvizhimosti-lnr/damage-480.webp": {
+      "source": "assets/img/news/reference/kadastrovaya-ocenka-nedvizhimosti-lnr/damage.webp",
+      "sourceSha256": "d38c649aabd242b06597df25416b74b111f415978855e14d38789ba1b357af62",
+      "derivedSha256": "b292cf04b396bd73930a83785dd71d44fc5fc6f6bdc24627bfcc10bd33cf0124"
+    },
+    "assets/img/derived/news/reference/kadastrovaya-ocenka-nedvizhimosti-lnr/damage-960.webp": {
+      "source": "assets/img/news/reference/kadastrovaya-ocenka-nedvizhimosti-lnr/damage.webp",
+      "sourceSha256": "d38c649aabd242b06597df25416b74b111f415978855e14d38789ba1b357af62",
+      "derivedSha256": "0c8cf1f2d17f73cb037d5daf033e9c89937f70f32ba386bca13e798f17c6ac60"
+    },
+    "assets/img/derived/news/reference/kadastrovaya-ocenka-nedvizhimosti-lnr/documents-480.webp": {
+      "source": "assets/img/news/reference/kadastrovaya-ocenka-nedvizhimosti-lnr/documents.webp",
+      "sourceSha256": "3850a857220862410f635ea471bb65fc6e8eff43d003eb1699b07cfccf24ee29",
+      "derivedSha256": "4f7527bfe0456c5148dfc186ac77fd52e36820b3ce6a864f062137952ceeb66f"
+    },
+    "assets/img/derived/news/reference/kadastrovaya-ocenka-nedvizhimosti-lnr/documents-960.webp": {
+      "source": "assets/img/news/reference/kadastrovaya-ocenka-nedvizhimosti-lnr/documents.webp",
+      "sourceSha256": "3850a857220862410f635ea471bb65fc6e8eff43d003eb1699b07cfccf24ee29",
+      "derivedSha256": "3e385d54493a075b0053882846eca8fffaa7a115c5c7ed3fcd43f84b5298feb6"
+    },
     "assets/img/derived/news/reference/lnr-vyplaty-terakt-118-26/cover-480.webp": {
       "source": "assets/img/news/reference/lnr-vyplaty-terakt-118-26/cover.webp",
       "sourceSha256": "a8e6844ef5805176c861358b6c8ff99a655b5125b70a86ed4fef4f72a0a07928",
