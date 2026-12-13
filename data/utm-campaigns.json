@@ -145,7 +145,8 @@
     "pensiya-stazh-lnr": "pensiya-stazh-lnr",
     "assessment-2026-12-06": "assessment-2026-12-06",
     "krm-2026-12-09": "krm-2026-12-09",
-    "kadastrovaya-ocenka-nedvizhimosti-lnr": "kadastrovaya-ocenka-nedvizhimosti-lnr"
+    "kadastrovaya-ocenka-nedvizhimosti-lnr": "kadastrovaya-ocenka-nedvizhimosti-lnr",
+    "assessment-2026-12-13": "assessment-2026-12-13"
   },
   "notes": "Existing campaigns preserve the previous generator URL slug. New publication campaigns use immutable metadata id. Keep old ids and overrides after URL changes."
 }
