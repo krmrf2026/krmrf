@@ -1,5 +1,20 @@
 [
   {
+    "stem": "year-cover",
+    "name": "photo_2026-12-16_08-56-45.webp",
+    "source": "Файл предоставлен владельцем проекта 16.12.2026",
+    "caption": "Редакционная иллюстрация спецпроекта KRM РФ. Место и дата съёмки фонового изображения не подтверждены.",
+    "alt": "Редакционная обложка: заснеженные жилые дома, итоги 2026 года и планы на 2027-й",
+    "author": null,
+    "license": null,
+    "license_status": "Не подтверждена; владелец проекта должен подтвердить права до публикации.",
+    "capture_date": null,
+    "webp_sha256": "f2ff1042da12a0140f7fb80ffc22108ce4853e2dc6fcbed997850e6cd779c50b",
+    "webp_width": 1254,
+    "webp_height": 1254,
+    "changes": "Оригинальный предоставленный WebP без изменения изображения. Адаптивные копии генерируются штатным сборщиком."
+  },
+  {
     "stem": "cover",
     "name": "Дом в Луганске на городке завода ОР.jpg",
     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/%D0%94%D0%BE%D0%BC_%D0%B2_%D0%9B%D1%83%D0%B3%D0%B0%D0%BD%D1%81%D0%BA%D0%B5_%D0%BD%D0%B0_%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%BA%D0%B5_%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%D0%B0_%D0%9E%D0%A0.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -23,7 +38,8 @@
     "webp_sha256": "86c9fcd00db79acca780cbf0c478fb3ac70a4485eadcfe967f1570b1a2a6ee2d",
     "webp_width": 1280,
     "webp_height": 930,
-    "changes": "Уменьшение размера и перекодирование в WebP; без ретуши. Лицензия исходного фото сохранена."
+    "changes": "Уменьшение размера и перекодирование в WebP; без ретуши. Лицензия исходного фото сохранена.",
+    "usage": "Прежняя обложка; сохранена в архиве исходников, не используется в статье."
   },
   {
     "stem": "service",

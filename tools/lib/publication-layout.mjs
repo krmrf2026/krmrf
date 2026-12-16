@@ -103,8 +103,9 @@ const normalizeToc = (html, item) => {
   headings = contentHeadings(html);
   const entries = headings.map(node => `<li><a href="#${escapeHtml(attribute(node.open, 'id'))}">${escapeHtml(textContent(html.slice(node.openEnd, node.closeStart)))}</a></li>`).join('');
   const compact = item.type === 'guide' && hasClass(articleNode(html), 'guide-compact');
+  const tocTitle = hasClass(articleNode(html), 'year-review') ? 'Содержание спецвыпуска' : 'Содержание памятки';
   const toc = compact
-    ? `<nav aria-label="Содержание" class="article-toc" id="guide-toc"><details><summary class="article-toc__title">Содержание памятки</summary><ol>${entries}</ol></details></nav>`
+    ? `<nav aria-label="Содержание" class="article-toc" id="guide-toc"><details><summary class="article-toc__title">${tocTitle}</summary><ol>${entries}</ol></details></nav>`
     : `<nav aria-label="Содержание" class="article-toc"><p class="article-toc__title">В материале</p><ol>${entries}</ol></nav>`;
   const article = articleNode(html);
   if (item.type === 'assessment') return insertBlock(html, article.closeStart, toc);

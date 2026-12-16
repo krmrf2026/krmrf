@@ -3101,16 +3101,6 @@
       "sourceSha256": "e1385dc168787285a59273ade424207fa358e7f95cf0f0b9c16e33bdafb99232",
       "derivedSha256": "c67076dc476480db39315b4c85c44432f36dfda7bd691923fea2020bfdb597f6"
     },
-    "assets/img/derived/news/reference/nedvizhimost-lnr-itogi-2026/cover-480.webp": {
-      "source": "assets/img/news/reference/nedvizhimost-lnr-itogi-2026/cover.webp",
-      "sourceSha256": "86c9fcd00db79acca780cbf0c478fb3ac70a4485eadcfe967f1570b1a2a6ee2d",
-      "derivedSha256": "c4bcb1e8d6c3001138f7d6acd2db7083639db5d52fc6d39e9f7ea647f60d97ed"
-    },
-    "assets/img/derived/news/reference/nedvizhimost-lnr-itogi-2026/cover-960.webp": {
-      "source": "assets/img/news/reference/nedvizhimost-lnr-itogi-2026/cover.webp",
-      "sourceSha256": "86c9fcd00db79acca780cbf0c478fb3ac70a4485eadcfe967f1570b1a2a6ee2d",
-      "derivedSha256": "db691b954da9310d9da20ba2847d8ebe5b14253e5a1a7a162c8993dc0c106959"
-    },
     "assets/img/derived/news/reference/nedvizhimost-lnr-itogi-2026/damage-480.webp": {
       "source": "assets/img/news/reference/nedvizhimost-lnr-itogi-2026/damage.webp",
       "sourceSha256": "8ebf2c1749f5b8c78ee4f817dfc4c685f209f0e090675671ffde3aa33a6d9b86",
@@ -3140,6 +3130,16 @@
       "source": "assets/img/news/reference/nedvizhimost-lnr-itogi-2026/spring.webp",
       "sourceSha256": "109c31d3b6b23211ebdba773ec3e06ebb00a43cf9ecfb4abbc031062712c33ee",
       "derivedSha256": "6a78b428101b5f2c1a96389300a722b3b71fabeccf94e47500a4dcd939b8f209"
+    },
+    "assets/img/derived/news/reference/nedvizhimost-lnr-itogi-2026/year-cover-480.webp": {
+      "source": "assets/img/news/reference/nedvizhimost-lnr-itogi-2026/year-cover.webp",
+      "sourceSha256": "f2ff1042da12a0140f7fb80ffc22108ce4853e2dc6fcbed997850e6cd779c50b",
+      "derivedSha256": "1165c7a8786aa7761333d286213b02c56ea6b3c937b2e0ccd9c1eed23db95535"
+    },
+    "assets/img/derived/news/reference/nedvizhimost-lnr-itogi-2026/year-cover-960.webp": {
+      "source": "assets/img/news/reference/nedvizhimost-lnr-itogi-2026/year-cover.webp",
+      "sourceSha256": "f2ff1042da12a0140f7fb80ffc22108ce4853e2dc6fcbed997850e6cd779c50b",
+      "derivedSha256": "37b1029727bfcd5ccb96b2eaaf3f8d856bdec1cc819a11151dd117e73478f0d4"
     },
     "assets/img/derived/news/reference/nedvizhimost-lnr-iz-za-granitsy/cover-480.webp": {
       "source": "assets/img/news/reference/nedvizhimost-lnr-iz-za-granitsy/cover.webp",

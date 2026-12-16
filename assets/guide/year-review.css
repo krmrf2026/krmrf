@@ -109,3 +109,37 @@
 .year-review .yr-hero .guide-status p { color:inherit; }
 @media print { .year-review .yr-hero .guide-status { background:#fff!important; } }
 .page--guide .content-card.year-review { border-top-color:var(--yr-gold); }
+
+/* 1.1 — Keep the freshness notice in the standard semantic header, but
+   paint the editorial masthead only behind the three title rows. */
+.year-review .yr-hero {
+  --yr-hero-pad: clamp(1.05rem,3vw,2rem);
+  display:grid; grid-template-columns:minmax(0,1fr); grid-template-rows:auto auto auto auto;
+  position:relative; isolation:isolate; padding:0; border:0; background:none;
+}
+.year-review .yr-hero::before {
+  content:""; grid-column:1; grid-row:1 / 4; z-index:-1;
+  background-color:var(--yr-pine);
+  background-image:radial-gradient(circle at 12% 18%,#f4f1eb30 0 1px,transparent 1.6px),radial-gradient(circle at 82% 72%,#f4f1eb25 0 1px,transparent 1.5px),linear-gradient(145deg,var(--yr-pine),var(--yr-pine-dark));
+  background-size:67px 71px,97px 89px,100% 100%;
+  border:1px solid #a692695c; border-radius:var(--yr-radius);
+}
+.year-review .yr-hero > .eyebrow { grid-column:1; grid-row:1; margin:0 var(--yr-hero-pad); padding-top:var(--yr-hero-pad); }
+.year-review .yr-hero > .article-title { grid-column:1; grid-row:2; margin:.65rem var(--yr-hero-pad) 1rem; }
+.year-review .yr-hero > .article-meta { grid-column:1; grid-row:3; margin:0 var(--yr-hero-pad); padding:.7rem 0 var(--yr-hero-pad); }
+.year-review .yr-hero > .guide-status { grid-column:1; grid-row:4; margin:.8rem 0 0; border-radius:7px; }
+/* The heading text already contains its section number; suppress automatic
+   list markers, preserve all anchor labels, and avoid split columns. */
+.year-review .article-toc { background:var(--yr-cream); border:1px solid var(--yr-line); border-top:3px solid var(--yr-gold); border-radius:var(--yr-radius); }
+.year-review .article-toc__title { color:var(--yr-pine); }
+.year-review .article-toc ol { columns:1; list-style:none; padding:.15rem 0 0; margin:0; }
+.year-review .article-toc li { margin:0; padding:0; border-top:1px solid var(--yr-line); }
+.year-review .article-toc a { display:flex; align-items:center; justify-content:space-between; gap:.8rem; min-height:44px; padding:.45rem .1rem; color:#214f43; text-decoration:none; line-height:1.4; }
+.year-review .article-toc a::after { content:""; flex:none; width:.45rem; height:.45rem; border-right:1.5px solid #8b754e; border-top:1.5px solid #8b754e; transform:rotate(45deg); margin-right:.3rem; }
+.year-review .article-toc a:hover { text-decoration:underline; }
+.year-review .article-toc a:focus-visible { outline:3px solid #906023; outline-offset:2px; }
+@media print {
+  .year-review .yr-hero { display:block; border:0!important; }
+  .year-review .yr-hero::before { display:none; }
+  .year-review .yr-hero > :is(.eyebrow,.article-title,.article-meta) { margin-left:0; margin-right:0; }
+}
