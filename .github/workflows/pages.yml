@@ -29,6 +29,16 @@ jobs:
         with:
           node-version-file: .nvmrc
           cache: npm
+      - name: Disable unrelated Microsoft APT feed
+        shell: bash
+        run: |
+          for source in /etc/apt/sources.list.d/*.list /etc/apt/sources.list.d/*.sources; do
+            [ -f "$source" ] || continue
+            if grep -qF 'https://packages.microsoft.com/ubuntu/24.04/prod' "$source"; then
+              echo "Disabling $source on CI runner"
+              sudo mv -- "$source" "$source.disabled"
+            fi
+          done
       - run: sudo apt-get update && sudo apt-get install -y imagemagick librsvg2-bin
       - run: npm ci
       - run: npx playwright install --with-deps chromium
