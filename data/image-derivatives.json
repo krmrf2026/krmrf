@@ -3093,48 +3093,53 @@
     },
     "assets/img/derived/news/reference/nedvizhimost-lnr-itogi-2026/apartment-480.webp": {
       "source": "assets/img/news/reference/nedvizhimost-lnr-itogi-2026/apartment.webp",
-      "sourceSha256": "9d8c32e160b5f76e2ebd28d74604f1b11984ff988cae66c88344eec30fa7a267",
-      "derivedSha256": "f8b01318b3e733b2c2660c3f28e7c46bc53bf26709d494902a0b533d48750d32"
+      "sourceSha256": "e1385dc168787285a59273ade424207fa358e7f95cf0f0b9c16e33bdafb99232",
+      "derivedSha256": "141ab658123fe1ce2f645ead4ba98e173aa30053b6d7fd762c61b1e752e2965f"
     },
     "assets/img/derived/news/reference/nedvizhimost-lnr-itogi-2026/apartment-960.webp": {
       "source": "assets/img/news/reference/nedvizhimost-lnr-itogi-2026/apartment.webp",
-      "sourceSha256": "9d8c32e160b5f76e2ebd28d74604f1b11984ff988cae66c88344eec30fa7a267",
-      "derivedSha256": "4b92ad26aa8ccfe2dcfe5fb0209210247e7782fd4b7782133680289c3d051478"
+      "sourceSha256": "e1385dc168787285a59273ade424207fa358e7f95cf0f0b9c16e33bdafb99232",
+      "derivedSha256": "c67076dc476480db39315b4c85c44432f36dfda7bd691923fea2020bfdb597f6"
     },
     "assets/img/derived/news/reference/nedvizhimost-lnr-itogi-2026/cover-480.webp": {
       "source": "assets/img/news/reference/nedvizhimost-lnr-itogi-2026/cover.webp",
-      "sourceSha256": "e75c6c1ad4d4662cfb09a855b4aa6f51d583727e79775bd12dfa1d4f59294427",
-      "derivedSha256": "2e3d4885a381b9653693d462b541ede2a53113892967b47b20e3aeea9a003bd8"
+      "sourceSha256": "86c9fcd00db79acca780cbf0c478fb3ac70a4485eadcfe967f1570b1a2a6ee2d",
+      "derivedSha256": "c4bcb1e8d6c3001138f7d6acd2db7083639db5d52fc6d39e9f7ea647f60d97ed"
     },
     "assets/img/derived/news/reference/nedvizhimost-lnr-itogi-2026/cover-960.webp": {
       "source": "assets/img/news/reference/nedvizhimost-lnr-itogi-2026/cover.webp",
-      "sourceSha256": "e75c6c1ad4d4662cfb09a855b4aa6f51d583727e79775bd12dfa1d4f59294427",
-      "derivedSha256": "3a3fc5b79833e231c78ac07ad66f534504f9013c2b7d7b4f035a2952809905e0"
+      "sourceSha256": "86c9fcd00db79acca780cbf0c478fb3ac70a4485eadcfe967f1570b1a2a6ee2d",
+      "derivedSha256": "db691b954da9310d9da20ba2847d8ebe5b14253e5a1a7a162c8993dc0c106959"
     },
     "assets/img/derived/news/reference/nedvizhimost-lnr-itogi-2026/damage-480.webp": {
       "source": "assets/img/news/reference/nedvizhimost-lnr-itogi-2026/damage.webp",
-      "sourceSha256": "81aa5fd9aa12c522f2346e045f545af1f8c8df04cd26b167b8f0826fd4b7c88e",
-      "derivedSha256": "aa321c29201af825b8813371d91bfb93695c551b0dce7229e96d9adb7ff46c05"
+      "sourceSha256": "8ebf2c1749f5b8c78ee4f817dfc4c685f209f0e090675671ffde3aa33a6d9b86",
+      "derivedSha256": "8e8b1943dacfdb1bb2a263d8b4483e8a81ecef1d1c4928bec3dc09f8d3d52beb"
     },
     "assets/img/derived/news/reference/nedvizhimost-lnr-itogi-2026/damage-960.webp": {
       "source": "assets/img/news/reference/nedvizhimost-lnr-itogi-2026/damage.webp",
-      "sourceSha256": "81aa5fd9aa12c522f2346e045f545af1f8c8df04cd26b167b8f0826fd4b7c88e",
-      "derivedSha256": "c6bfb3093004e2c333b29269885d888075839a16706355258a52701247994a94"
+      "sourceSha256": "8ebf2c1749f5b8c78ee4f817dfc4c685f209f0e090675671ffde3aa33a6d9b86",
+      "derivedSha256": "bfaaca3914ce20219978a6dad3c2625add79becf7a5ffc04bb148a298d7af4f1"
     },
     "assets/img/derived/news/reference/nedvizhimost-lnr-itogi-2026/service-480.webp": {
       "source": "assets/img/news/reference/nedvizhimost-lnr-itogi-2026/service.webp",
-      "sourceSha256": "8ef330be126b6ddf037f1e4cc9ce81788556d21e071e9dbd34555eee05d58703",
-      "derivedSha256": "464fe001a5934a84bca8e6fe09d0a7c16e7d4ce960f9a472426050d0776d9d6d"
+      "sourceSha256": "535c7f66782ec1769a12478c6ca15e9f1c498f0fb8265ff09880587824aef913",
+      "derivedSha256": "50dfcdbdfa61dcbc2b771492fc4c111f82c16868ff2e4c64fb97d47e7aec8e90"
     },
     "assets/img/derived/news/reference/nedvizhimost-lnr-itogi-2026/service-960.webp": {
       "source": "assets/img/news/reference/nedvizhimost-lnr-itogi-2026/service.webp",
-      "sourceSha256": "8ef330be126b6ddf037f1e4cc9ce81788556d21e071e9dbd34555eee05d58703",
-      "derivedSha256": "f151f9b80262555898426ae8f43579f89ff85928efa2a7da798cc230d7d580fb"
+      "sourceSha256": "535c7f66782ec1769a12478c6ca15e9f1c498f0fb8265ff09880587824aef913",
+      "derivedSha256": "6d5c96003c51eaabcea15bd79ad60f3733ad2f2ccf0ec15e4f95dc52608e69e9"
     },
     "assets/img/derived/news/reference/nedvizhimost-lnr-itogi-2026/spring-480.webp": {
       "source": "assets/img/news/reference/nedvizhimost-lnr-itogi-2026/spring.webp",
-      "sourceSha256": "3db34f82ddcbae7d36bad6e4b5c628eab47eba3befbfa3a20f15ed705794da89",
-      "derivedSha256": "7700d751e366619c4f10b461e23ff32d5ca0d1367c1755289870d62d69431b60"
+      "sourceSha256": "109c31d3b6b23211ebdba773ec3e06ebb00a43cf9ecfb4abbc031062712c33ee",
+      "derivedSha256": "877ea5708522df1b9912d6b32688b09a907c41d5fc6a09756b8b4b8cc27f2f9e"
+    },
+    "assets/img/derived/news/reference/nedvizhimost-lnr-itogi-2026/spring-960.webp": {
+      "source": "assets/img/news/reference/nedvizhimost-lnr-itogi-2026/spring.webp",
+      "sourceSha256": "109c31d3b6b23211ebdba773ec3e06ebb00a43cf9ecfb4abbc031062712c33ee",
+      "derivedSha256": "6a78b428101b5f2c1a96389300a722b3b71fabeccf94e47500a4dcd939b8f209"
     },
     "assets/img/derived/news/reference/nedvizhimost-lnr-iz-za-granitsy/cover-480.webp": {
       "source": "assets/img/news/reference/nedvizhimost-lnr-iz-za-granitsy/cover.webp",
