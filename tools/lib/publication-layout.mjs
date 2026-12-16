@@ -103,10 +103,11 @@ const normalizeToc = (html, item) => {
   headings = contentHeadings(html);
   const entries = headings.map(node => `<li><a href="#${escapeHtml(attribute(node.open, 'id'))}">${escapeHtml(textContent(html.slice(node.openEnd, node.closeStart)))}</a></li>`).join('');
   const compact = item.type === 'guide' && hasClass(articleNode(html), 'guide-compact');
-  const tocTitle = hasClass(articleNode(html), 'year-review') ? 'Содержание спецвыпуска' : 'Содержание памятки';
+  const special = ['special-issue', 'year-review'].some(name => hasClass(articleNode(html), name));
+  const tocTitle = special ? 'Содержание спецвыпуска' : compact ? 'Содержание памятки' : 'В материале';
   const toc = compact
     ? `<nav aria-label="Содержание" class="article-toc" id="guide-toc"><details><summary class="article-toc__title">${tocTitle}</summary><ol>${entries}</ol></details></nav>`
-    : `<nav aria-label="Содержание" class="article-toc"><p class="article-toc__title">В материале</p><ol>${entries}</ol></nav>`;
+    : `<nav aria-label="Содержание" class="article-toc"><p class="article-toc__title">${tocTitle}</p><ol>${entries}</ol></nav>`;
   const article = articleNode(html);
   if (item.type === 'assessment') return insertBlock(html, article.closeStart, toc);
   const firstRegular = headings.find(node => !ancestors(node).some(parent => hasClass(parent, 'note-box'))) || headings[0];

@@ -204,3 +204,33 @@ test('parser preserves quoted angle brackets, raw scripts and HTML text', () => 
   assert.equal(attribute(nodes[1].open, 'title'), 'a > b');
   assert.throws(() => scanElements('<article><p>lost</article>'), /Несогласованные/);
 });
+
+test('special issue is opt-in across guide and article types; ordinary layouts stay unchanged', () => {
+  for (const type of ['guide', 'article', 'assessment']) {
+    const item = pages.find(item => item.type === type && !item.url.includes('nedvizhimost-lnr-itogi-2026') && read(`${item.url.slice(1)}index.html`).includes('class="article-toc"'));
+    assert.ok(item, type);
+    const original = read(`${item.url.slice(1)}index.html`);
+    const article = scanElements(original).find(node => node.tag === 'article' && hasClass(node, 'article'));
+    const variant = original.slice(0, article.start) + article.open.replace(/class="/, 'class="special-issue ') + original.slice(article.openEnd);
+    const normalized = syncPublicationLayout(variant, item, pages);
+    assert.match(normalized, /class="article-toc__title">Содержание спецвыпуска</);
+    assert.equal(syncPublicationLayout(normalized, item, pages), normalized);
+    assert.equal(syncPublicationLayout(original, item, pages), original);
+  }
+});
+
+test('shared and seasonal styles are loaded only by opted-in publications', () => {
+  for (const item of pages) {
+    const html = read(`${item.url.slice(1)}index.html`);
+    const nodes = scanElements(html);
+    const article = nodes.find(node => node.tag === 'article' && hasClass(node, 'article'));
+    const special = hasClass(article, 'special-issue');
+    const winter = hasClass(article, 'year-review');
+    const styles = nodes.filter(node => node.tag === 'link' && attribute(node.open, 'rel') === 'stylesheet').map(node => attribute(node.open, 'href'));
+    const shared = styles.findIndex(href => href.startsWith('/assets/guide/special-issue.css'));
+    const seasonal = styles.findIndex(href => href.startsWith('/assets/guide/year-review.css'));
+    assert.equal(shared >= 0, special || winter, item.url);
+    assert.equal(seasonal >= 0, winter, item.url);
+    if (winter) assert.ok(shared < seasonal, item.url);
+  }
+});
