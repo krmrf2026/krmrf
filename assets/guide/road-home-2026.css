@@ -1,0 +1,35 @@
+/* KRM SPECIAL 02. Длины полос от числа ответов в каждом блоке. */
+.special-issue.road-home-2026 .yr-return-1 { --yr-old:30.0000%; }
+.special-issue.road-home-2026 .yr-return-2 { --yr-old:21.1111%; }
+.special-issue.road-home-2026 .yr-return-3 { --yr-old:11.1111%; }
+.special-issue.road-home-2026 .yr-return-4 { --yr-old:24.4444%; }
+.special-issue.road-home-2026 .yr-return-5 { --yr-old:3.3333%; }
+.special-issue.road-home-2026 .yr-return-6 { --yr-old:10.0000%; }
+.special-issue.road-home-2026 .yr-needs-1 { --yr-old:53.7931%; }
+.special-issue.road-home-2026 .yr-needs-2 { --yr-old:21.3793%; }
+.special-issue.road-home-2026 .yr-needs-3 { --yr-old:17.2414%; }
+.special-issue.road-home-2026 .yr-needs-4 { --yr-old:7.5862%; }
+.special-issue.road-home-2026 .road-choice { display:flex; gap:1em; justify-content:space-between; align-items:baseline; line-height:1.35; }
+.special-issue.road-home-2026 .road-choice strong { flex:none; white-space:nowrap; font-variant-numeric:tabular-nums; color:var(--yr-pine); }
+.special-issue.road-home-2026 .road-plot .yr-bars { background:#e2e7de; border-radius:3px; }
+.special-issue.road-home-2026 .road-plot .yr-bar-old { background:#416b58; }
+.special-issue.road-home-2026 .road-note { font-size:.9em; color:var(--yr-muted); margin-bottom:0; }
+.special-issue.road-home-2026 .road-sources details { border-top:1px solid var(--yr-line); }
+.special-issue.road-home-2026 .road-sources summary { cursor:pointer; padding:.8rem 0; font-weight:700; color:var(--yr-pine); }
+.special-issue.road-home-2026 .road-sources summary:focus-visible { outline:3px solid #906023; outline-offset:2px; }
+.special-issue.road-home-2026 .road-sources ul { font-size:.92em; margin-top:0; padding-left:1.25rem; }
+.special-issue.road-home-2026 .yr-plan :is(td,th):last-child { text-align:right; font-variant-numeric:tabular-nums; }
+.special-issue.road-home-2026 .yr-finale a { color:#ffe2a2; text-decoration:underline; text-underline-offset:.15em; }
+.special-issue.road-home-2026 .yr-finale a:focus-visible { outline:2px solid #ffe2a2; outline-offset:2px; }
+@media print {
+ body:has(article.special-issue.road-home-2026) > .skip-link { display:none!important; }
+ .special-issue.road-home-2026 .yr-situations { display:block!important; }
+ .special-issue.road-home-2026 .yr-situation-grid { display:block; }
+ .special-issue.road-home-2026 .yr-situation-grid a { min-height:0; padding:.18rem; border:0; font-size:10pt; }
+ .special-issue.road-home-2026 details::details-content { display:block!important; content-visibility:visible!important; }
+ .special-issue.road-home-2026 .road-sources summary { list-style:none; break-after:avoid; }
+ .special-issue.road-home-2026 .road-sources li { break-inside:avoid; }
+ .special-issue.road-home-2026 .yr-finale { break-inside:avoid; }
+ .special-issue.road-home-2026 .yr-finale p { color:#111!important; }
+ .special-issue.road-home-2026 p { widows:3; orphans:3; }
+}
