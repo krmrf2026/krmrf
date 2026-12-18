@@ -33,3 +33,18 @@
  .special-issue.road-home-2026 .yr-finale p { color:#111!important; }
  .special-issue.road-home-2026 p { widows:3; orphans:3; }
 }
+
+/* Архивные фотографии. Сохраняем в кадре и верхушки деревьев, и следы на снегу. */
+.special-issue.road-home-2026 .road-photo { margin-inline:auto; break-inside:avoid; }
+.special-issue.road-home-2026 .road-square { max-width:34rem; }
+.special-issue.road-home-2026 .road-portrait { max-width:28rem; }
+.special-issue.road-home-2026 .article-cover.road-photo { max-width:38rem; }
+.special-issue.road-home-2026 .road-photo img { height:auto; object-fit:contain; border-radius:var(--yr-radius); }
+.special-issue.road-home-2026 .road-photo figcaption { border-left:2px solid var(--yr-gold); padding-left:.85rem; color:var(--yr-pine); text-wrap:pretty; }
+.special-issue.road-home-2026 .road-credit { display:block; margin-top:.18rem; font-size:.92em; color:var(--yr-muted); }
+@media print {
+ .special-issue.road-home-2026 .road-photo { max-width:136mm; margin-block:5mm; }
+ .special-issue.road-home-2026 .road-portrait { max-width:95mm; }
+ .special-issue.road-home-2026 .article-cover.road-photo { max-width:125mm; }
+ .special-issue.road-home-2026 .road-photo figcaption { font-size:9pt; }
+}

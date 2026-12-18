@@ -2036,15 +2036,90 @@
       "sourceSha256": "d6ccbbad9b0a605af2a9367dbe3879ffd970b864dee1b1973e536b8d3f8590b3",
       "derivedSha256": "287cfd643dcf8062a5ff3918a959b4bddcfa5a7a1cf17d37dff001dda62eca0d"
     },
+    "assets/img/derived/news/civilian-impact/doroga-domoy-lnr/alley-480.webp": {
+      "source": "assets/img/news/civilian-impact/doroga-domoy-lnr/alley.webp",
+      "sourceSha256": "a297ead82fca35cda8a4e0fcbbdc40b1a9e91706bc4ea7b6adeff6ac447889e6",
+      "derivedSha256": "f6300e9473bf92a724256ea3bf3d220efd3cc27ee62f5da5bf4221acc8d6806f"
+    },
+    "assets/img/derived/news/civilian-impact/doroga-domoy-lnr/alley-960.webp": {
+      "source": "assets/img/news/civilian-impact/doroga-domoy-lnr/alley.webp",
+      "sourceSha256": "a297ead82fca35cda8a4e0fcbbdc40b1a9e91706bc4ea7b6adeff6ac447889e6",
+      "derivedSha256": "079e3d1dd4322d24b6894362a6c114ce11adb3ea1057930eb41e07f407351a8a"
+    },
     "assets/img/derived/news/civilian-impact/doroga-domoy-lnr/cover-480.webp": {
       "source": "assets/img/news/civilian-impact/doroga-domoy-lnr/cover.webp",
-      "sourceSha256": "497cccc6c98275a8e423438e32eaf94608c3e9f2727e625df7a77b228b7dc712",
-      "derivedSha256": "c881adc2f2266b23cf3f7ee38ad80653283ad607af63c37c8f35b98f9fa45c46"
+      "sourceSha256": "c8b2f404350d179f536d2ae222b7d5f0dd474fd3149da0b7d5bb474336700d40",
+      "derivedSha256": "d6fa5c3c696e4bd921b8a8f44c1973ea842baa202eb73333fe62e0e83eeb0050"
     },
     "assets/img/derived/news/civilian-impact/doroga-domoy-lnr/cover-960.webp": {
       "source": "assets/img/news/civilian-impact/doroga-domoy-lnr/cover.webp",
-      "sourceSha256": "497cccc6c98275a8e423438e32eaf94608c3e9f2727e625df7a77b228b7dc712",
-      "derivedSha256": "588b4b0fc9bfbc46bb54d53e3a2289f8d6e4b90392bf9f3da8e5f003563de6a3"
+      "sourceSha256": "c8b2f404350d179f536d2ae222b7d5f0dd474fd3149da0b7d5bb474336700d40",
+      "derivedSha256": "34552638deca0702b8df7572f3efb6a03a6c4b1f80dba2e354e282e6ec08a4f0"
+    },
+    "assets/img/derived/news/civilian-impact/doroga-domoy-lnr/footbridge-480.webp": {
+      "source": "assets/img/news/civilian-impact/doroga-domoy-lnr/footbridge.webp",
+      "sourceSha256": "3c97ff44c57ece96b154c3134ae093e2f2275eb0cc1e2801c84a1b86f5087efd",
+      "derivedSha256": "3858230cf14996344f7373fb1a84a583fcb6115fabe8f21e614521d55b93507b"
+    },
+    "assets/img/derived/news/civilian-impact/doroga-domoy-lnr/house-480.webp": {
+      "source": "assets/img/news/civilian-impact/doroga-domoy-lnr/house.webp",
+      "sourceSha256": "a1c5258f4a46e9100fd99b5d2dd2043e1f30cbe0fc495a5bab3d0acceb63e061",
+      "derivedSha256": "1cab21df8f8864b7e2dcd6887005dc7b1eb49fee0cfe0dcc71100b8cbe08a869"
+    },
+    "assets/img/derived/news/civilian-impact/doroga-domoy-lnr/house-960.webp": {
+      "source": "assets/img/news/civilian-impact/doroga-domoy-lnr/house.webp",
+      "sourceSha256": "a1c5258f4a46e9100fd99b5d2dd2043e1f30cbe0fc495a5bab3d0acceb63e061",
+      "derivedSha256": "ba659def9958bad44078cadb21580d092c9631dae48619426eaf321857b55400"
+    },
+    "assets/img/derived/news/civilian-impact/doroga-domoy-lnr/path-480.webp": {
+      "source": "assets/img/news/civilian-impact/doroga-domoy-lnr/path.webp",
+      "sourceSha256": "288f43129fef61d1509e30c5f8079f3860b76a08d6e176f674373205bd1b94e3",
+      "derivedSha256": "66f95a4148f3e4b495ff7678154c184f4cfaf137145d7f4ea341acb98abce083"
+    },
+    "assets/img/derived/news/civilian-impact/doroga-domoy-lnr/path-960.webp": {
+      "source": "assets/img/news/civilian-impact/doroga-domoy-lnr/path.webp",
+      "sourceSha256": "288f43129fef61d1509e30c5f8079f3860b76a08d6e176f674373205bd1b94e3",
+      "derivedSha256": "2bf3e00c5bc3bd4c376fd4df19d748a569aaab3fb5a106d860a84c621b63faa8"
+    },
+    "assets/img/derived/news/civilian-impact/doroga-domoy-lnr/rooftops-480.webp": {
+      "source": "assets/img/news/civilian-impact/doroga-domoy-lnr/rooftops.webp",
+      "sourceSha256": "75217a875f777d2247e04677bab80b7bded2ce69a908218d4e01e059ff3c9074",
+      "derivedSha256": "5377f6bb2fb2ca80dde33dad11208b867b90007e81907cdf25508bd99ea9f2a7"
+    },
+    "assets/img/derived/news/civilian-impact/doroga-domoy-lnr/rooftops-960.webp": {
+      "source": "assets/img/news/civilian-impact/doroga-domoy-lnr/rooftops.webp",
+      "sourceSha256": "75217a875f777d2247e04677bab80b7bded2ce69a908218d4e01e059ff3c9074",
+      "derivedSha256": "99aebd1f33e03fcdfb440464ad2318af503ae3be493a91b08d3bbcea82ab4dcd"
+    },
+    "assets/img/derived/news/civilian-impact/doroga-domoy-lnr/steps-480.webp": {
+      "source": "assets/img/news/civilian-impact/doroga-domoy-lnr/steps.webp",
+      "sourceSha256": "215031bbb2cfee2dd967961266b3e3beac8e92509238fa39b33bf17515196843",
+      "derivedSha256": "823ae989c4899b5142d95689007c5a1a9d9edfdbfc2a0150a25421bc1296d148"
+    },
+    "assets/img/derived/news/civilian-impact/doroga-domoy-lnr/steps-960.webp": {
+      "source": "assets/img/news/civilian-impact/doroga-domoy-lnr/steps.webp",
+      "sourceSha256": "215031bbb2cfee2dd967961266b3e3beac8e92509238fa39b33bf17515196843",
+      "derivedSha256": "9af59469ea255a6161c2d77bc16d50147f5c85645fadeeb23716933617ab2026"
+    },
+    "assets/img/derived/news/civilian-impact/doroga-domoy-lnr/tractor-480.webp": {
+      "source": "assets/img/news/civilian-impact/doroga-domoy-lnr/tractor.webp",
+      "sourceSha256": "4bbc19daaf9febb70cd8db7c03e2df6762118d2fb198e1155062a960b05c461c",
+      "derivedSha256": "3b6f3a0f6116463682248fe8f05f6f53b766270a9d4b761227dc71bb4aad612b"
+    },
+    "assets/img/derived/news/civilian-impact/doroga-domoy-lnr/tractor-960.webp": {
+      "source": "assets/img/news/civilian-impact/doroga-domoy-lnr/tractor.webp",
+      "sourceSha256": "4bbc19daaf9febb70cd8db7c03e2df6762118d2fb198e1155062a960b05c461c",
+      "derivedSha256": "098dbcf1022c5c78d58208d0d973fef810169214de9dac90e51bf6bc79aeae8f"
+    },
+    "assets/img/derived/news/civilian-impact/doroga-domoy-lnr/yard-480.webp": {
+      "source": "assets/img/news/civilian-impact/doroga-domoy-lnr/yard.webp",
+      "sourceSha256": "a80bdee1ad4e14ef69e517e15ffd138891c0a9385d1560545f2b67344ecac3d4",
+      "derivedSha256": "137646967a9c4e6105c1adce217345d5417a7a49475bff8c26a469761e807670"
+    },
+    "assets/img/derived/news/civilian-impact/doroga-domoy-lnr/yard-960.webp": {
+      "source": "assets/img/news/civilian-impact/doroga-domoy-lnr/yard.webp",
+      "sourceSha256": "a80bdee1ad4e14ef69e517e15ffd138891c0a9385d1560545f2b67344ecac3d4",
+      "derivedSha256": "ddec0e70bc7d178b0b8ea206346972a8d02c404b2263fbdb8e07c88cfc8300ab"
     },
     "assets/img/derived/news/civilian-impact/energetika-lnr-2026-11-11/cover-480.webp": {
       "source": "assets/img/news/civilian-impact/energetika-lnr-2026-11-11/cover.jpg",
