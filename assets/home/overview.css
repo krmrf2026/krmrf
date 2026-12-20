@@ -1,0 +1,25 @@
+/* Только главная. Короткая шапка оставляет место свежим публикациям. */
+.home-main .hero { padding-block:clamp(1.5rem,3vw,2.5rem); }
+.home-main .hero h1 { font-size:clamp(1.8rem,1.3rem + 1.7vw,2.8rem); text-wrap:balance; }
+.home-main .hero .container { display:grid; gap:1.3rem; align-items:center; }
+.home-main .hero .hero-actions { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); margin:0; }
+.home-main .hero .button { padding:.5rem; line-height:1.35; text-align:center; }
+.home-main .hero time { display:block; font-size:var(--text-sm); font-weight:500; }
+.home-main .hero + .home-section { padding-top:clamp(1.5rem,2.5vw,2.25rem); }
+.home-main .section-heading { margin-bottom:1.1rem; }
+.home-main .section-heading h2 { font-size:clamp(1.45rem,1.2rem + 1vw,2rem); }
+.home-main [data-catalog="home:important"] .eyebrow {
+  display:flex; flex-wrap:wrap; gap:.25rem .75rem; justify-content:space-between;
+  align-items:baseline; letter-spacing:.03em; margin-top:0;
+}
+.home-main .eyebrow time { font-size:var(--text-sm); text-transform:none; letter-spacing:0; }
+@media (min-width:901px) {
+  .home-main .hero .container { grid-template-columns:minmax(0,1fr) minmax(340px,34%); gap:2.5rem; }
+}
+@media (min-width:641px) and (max-width:900px) {
+  .home-main .hero .hero-actions { grid-template-columns:repeat(4,minmax(0,1fr)); }
+}
+@media (max-width:640px) {
+  .home-main .section-heading { gap:.25rem; }
+  .home-main .hero .button { font-size:.925rem; }
+}

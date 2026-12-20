@@ -1,0 +1,2 @@
+/* Дата и название остаются в кадре на квадратных обложках серии. */
+.material-card[data-year-issue] img { object-fit:contain; background:#1c304c; }

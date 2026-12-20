@@ -9,6 +9,7 @@ import { syncPublicationLayout } from './lib/publication-layout.mjs';
 import { cardImageSizes } from './lib/image-sizes.mjs';
 import { encodeSearchTerms } from './lib/search-index.mjs';
 import { todayIso, requiresReview, reviewLabelAssetVersion } from './lib/guide-freshness.mjs';
+import { yearReview2026, syncYearCardStyle } from './lib/year-review-2026.mjs';
 import { sortNewest, selectHome, selectItems } from './lib/catalog.mjs';
 import { syncChronicleStatus } from './lib/chronicle-status.mjs';
 import { dossierEventIssues, syncDossierEvents } from './lib/dossier-events.mjs';
@@ -239,9 +240,10 @@ const reviewSummary = item => requiresReview(item)
   ? `<small class="review-summary" ${reviewAttrs(item)}>${escapeHtml(globalThis.KRMReview.label(reviewData(item), FRESHNESS_DATE))}</small>`
   : '';
 
-const cardHtml = (item, catalogKey = '', layout = 'two') => {
+const cardHtml = (item, catalogKey = '', layout = 'two', lead = false) => {
   const section = SECTION_LABELS[item.section] || item.section || 'Материалы';
-  const type = TYPE_LABELS[item.type] || item.type || 'Материал';
+  const issue = annual.published.get(item.id);
+  const type = issue ? 'Спецвыпуск ' + issue : TYPE_LABELS[item.type] || item.type || 'Материал';
   const topics = Array.isArray(item.topics) && item.topics.length
     ? ` data-topics="${escapeHtml(item.topics.join(' '))}"`
     : '';
@@ -249,7 +251,10 @@ const cardHtml = (item, catalogKey = '', layout = 'two') => {
   const dateLabel = item.type === 'dossier' && item.dateModified > item.datePublished
     ? `Обновлено <time datetime="${escapeHtml(item.dateModified)}">${escapeHtml(formatDate(item.dateModified))}</time><br/>Опубликовано <time datetime="${escapeHtml(item.datePublished)}">${escapeHtml(formatDate(item.datePublished))}</time>`
     : `<time datetime="${escapeHtml(item.datePublished)}">${escapeHtml(formatDate(item.datePublished))}</time>`;
-  return `<article class="material-card"${catalog} data-section="${escapeHtml(item.section)}"${topics} data-type="${escapeHtml(item.type)}">${imageMarkup(item, layout)}<div class="material-card__body"><p class="eyebrow">${escapeHtml(type)} · ${escapeHtml(section)}</p><h2><a href="${escapeHtml(item.url)}">${escapeHtml(item.title)}</a></h2><p>${escapeHtml(item.excerpt || '')}</p><p class="card-meta">${dateLabel}</p>${reviewSummary(item)}</div></article>`;
+  const label = lead
+    ? `<time datetime="${escapeHtml(item.datePublished)}">${escapeHtml(formatArchiveDate(item.datePublished))}</time><span>${escapeHtml(type)}</span>`
+    : `${escapeHtml(type)} · ${escapeHtml(section)}`;
+  return `<article class="material-card"${catalog}${issue ? ` data-year-issue="${issue}"` : ''} data-section="${escapeHtml(item.section)}"${topics} data-type="${escapeHtml(item.type)}">${imageMarkup(item, layout)}<div class="material-card__body"><p class="eyebrow">${label}</p><h2><a href="${escapeHtml(item.url)}">${escapeHtml(item.title)}</a></h2><p>${escapeHtml(item.excerpt || '')}</p>${lead ? '' : `<p class="card-meta">${dateLabel}</p>`}${reviewSummary(item)}</div></article>`;
 };
 
 const replaceCatalog = (html, key, items, innerOverride = null) => {
@@ -266,7 +271,7 @@ const replaceCatalog = (html, key, items, innerOverride = null) => {
     if (!rootMatch) throw new Error(`Не удалось разобрать контейнер «${key}»`);
     const [, tag, attrs] = rootMatch;
     const layout = /\bmaterial-grid--three\b/.test(attrs) ? 'three' : 'two';
-    const inner = innerOverride ?? items.map(item => cardHtml(item, '', layout)).join('');
+    const inner = innerOverride ?? items.map(item => cardHtml(item, '', layout, key === 'home:important')).join('');
     replacement = `<${tag}${attrs}>${inner}</${tag}>`;
   }
   return html.replace(pattern, `<!-- KRM CATALOG ${key} START -->${replacement}<!-- KRM CATALOG ${key} END -->`);
@@ -589,12 +594,13 @@ for (const file of listHtmlFiles(ROOT)) {
   write(file, removeVisibleBuildMeta(html));
 }
 
+const annual = yearReview2026(readJson('editorial/year-review-2026.json'), pages);
 const dossierEvents = readJson('data/dossier-events.json');
 const eventErrors = dossierEventIssues(dossierEvents, pages, FRESHNESS_DATE);
 if (eventErrors.length) throw new Error(eventErrors.join('\n'));
 for (const item of pages) {
   const file = urlToHtmlFile(item.url);
-  const html = syncPublicationMetadata(syncDossierEvents(read(file), item, dossierEvents), item, site.buildDate);
+  const html = syncPublicationMetadata(syncDossierEvents(annual.sync(read(file), item), item, dossierEvents), item, site.buildDate);
   write(file, syncChronicleStatus(syncPublicationLayout(html, item, pages), item, pages));
 }
 
@@ -669,7 +675,7 @@ const pageJobs = [
 for (const [file, key] of pageJobs) {
   const items = selectItems(enriched, key);
   let html = read(file);
-  html = replaceCatalog(html, key, items);
+  html = syncYearCardStyle(replaceCatalog(html, key, items));
   if (key === 'chronicle:kremennaya') {
     html = syncKremennayaIntro(html, latestKremennayaStateItem(enriched));
   }
@@ -685,14 +691,24 @@ for (const group of ['important', 'assessment', 'kremennaya', 'guide', 'dossier'
   home = replaceCatalog(home, key, items);
   items.forEach(item => usedHomeUrls.add(item.url));
 }
-const latestAssessment = enriched.filter(item => item.type === 'assessment').sort(sortNewest)[0];
+const [latestAssessment] = selectHome(enriched, 'assessment');
+const zones = readJson('data/zones.geojson');
 if (latestAssessment) {
-  home = home.replace(/<a class="button" href="[^"]*">Последняя оценка<\/a>/, `<a class="button" href="${escapeHtml(latestAssessment.url)}">Последняя оценка</a>`);
+  const actions = [
+    ['Карта', '/map/', zones.updated.slice(0, 10)],
+    ['Оценка фронта', latestAssessment.url, latestAssessment.datePublished],
+    ['Кременная', '/kremennaya/'],
+    ['Справочник', '/reference/']
+  ].map(([label, url, date]) => {
+    const text = date ? `${label} <time datetime="${date}">${formatCompactDate(date)}</time>` : label;
+    return `<a class="button${url === '/map/' ? ' button--primary' : ''}" href="${escapeHtml(url)}"><span>${text}</span></a>`;
+  }).join('');
+  home = home.replace(/(<section class="hero">[\s\S]*?<div class="hero-actions">)[\s\S]*?<\/div>/,
+    (_, start) => start + actions + '</div>');
 }
-write('index.html', home);
+write('index.html', syncYearCardStyle(home));
 
 let mapPage = read('map/index.html');
-const zones = readJson('data/zones.geojson');
 const mapChanges = readJson('data/map-changes.json');
 const mapUpdated = formatMapDateTime(zones.updated);
 const mapDay=zones.updated.slice(0,10).split('-').reverse().join('.');

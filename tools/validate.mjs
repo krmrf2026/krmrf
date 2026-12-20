@@ -6,6 +6,7 @@ import { SITE_URL, TYPE_LABELS, SECTION_LABELS } from './lib/project.mjs';
 import { cspForFile, REFERRER_POLICY } from './lib/hosting.mjs';
 import { checkUniformity } from './lib/check-uniformity.mjs';
 import { decodeSearchTerms } from './lib/search-index.mjs';
+import { yearReview2026, syncYearCardStyle } from './lib/year-review-2026.mjs';
 import { selectHome, selectItems } from './lib/catalog.mjs';
 import { escapeHtml as escapeHtmlForValidation } from './lib/html-fragments.mjs';
 import { CHRONICLE_SERIES, chronicleStatus } from './lib/chronicle-status.mjs';
@@ -458,10 +459,19 @@ const requiredCatalogs = {
 };
 for (const [file, keys] of Object.entries(requiredCatalogs)) {
   const html = read(file);
+  if (html !== syncYearCardStyle(html)) errors.push(file + ': проверьте подключение стилей карточек спецвыпусков.');
   keys.forEach(key => {
     if (!html.includes(`KRM CATALOG ${key} START`) || !html.includes(`KRM CATALOG ${key} END`)) errors.push(`${file}: отсутствуют маркеры ${key}`);
   });
 }
+
+try {
+  const annual = yearReview2026(readJson('editorial/year-review-2026.json'), pages);
+  for (const item of pages.filter(page => annual.published.has(page.id))) {
+    const html = read(item.url.slice(1) + 'index.html');
+    if (html !== annual.sync(html, item)) errors.push(item.id + ': дата или навигация серии не совпадает с каталогом.');
+  }
+} catch (error) { errors.push('Серия итогов 2026 года. ' + error.message); }
 
 const expectedHomeCounts = new Map([
   ['home:important', 3],
