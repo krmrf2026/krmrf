@@ -2826,6 +2826,56 @@
       "sourceSha256": "98b01d9ab9ad716ec7e7e74982bef92e5c7454867e398e17c3a65c5775177187",
       "derivedSha256": "1614887ef0c77d294367d107b43634ef6fe81e3b7d5e007947d2c6016178ac67"
     },
+    "assets/img/derived/news/lnr/lnr-itogi-2026/cover-480.webp": {
+      "source": "assets/img/news/lnr/lnr-itogi-2026/cover.webp",
+      "sourceSha256": "6963765f105d0d4eb11909cea89f71b771f0026dd14d48c9c15c60213b6ad771",
+      "derivedSha256": "e018468aabcdea8d44b18de924860c9ffc7461c5a45e20aabf362b71c351cc94"
+    },
+    "assets/img/derived/news/lnr/lnr-itogi-2026/cover-960.webp": {
+      "source": "assets/img/news/lnr/lnr-itogi-2026/cover.webp",
+      "sourceSha256": "6963765f105d0d4eb11909cea89f71b771f0026dd14d48c9c15c60213b6ad771",
+      "derivedSha256": "7a7f9aac5f5eca22ea2a6e43c8785f10988fed73ac846fd5df062ba20e428fef"
+    },
+    "assets/img/derived/news/lnr/lnr-itogi-2026/krasnodon-480.webp": {
+      "source": "assets/img/news/lnr/lnr-itogi-2026/krasnodon.webp",
+      "sourceSha256": "924cc43cc0224845da6be916961e170aa5c68ea2f506889cee2cecee370a4c79",
+      "derivedSha256": "6b24cc1794b039bacb25dfcaf57e8508a91b8dfc19f9f993d4f8918c39d79146"
+    },
+    "assets/img/derived/news/lnr/lnr-itogi-2026/kremennaya-480.webp": {
+      "source": "assets/img/news/lnr/lnr-itogi-2026/kremennaya.webp",
+      "sourceSha256": "4537b014e819570c70151ecee8b89c524e5b4b3bffac3849505fcee2b49f7bc3",
+      "derivedSha256": "985c46133ac91c0c2e0a0488fa7073a552e9824bf717c0301a80f6999efa29a4"
+    },
+    "assets/img/derived/news/lnr/lnr-itogi-2026/kremennaya-960.webp": {
+      "source": "assets/img/news/lnr/lnr-itogi-2026/kremennaya.webp",
+      "sourceSha256": "4537b014e819570c70151ecee8b89c524e5b4b3bffac3849505fcee2b49f7bc3",
+      "derivedSha256": "cf857c49dd099852319efeb5a1bf70612e98facdbc28d6367596074a5e8e47ee"
+    },
+    "assets/img/derived/news/lnr/lnr-itogi-2026/market-480.webp": {
+      "source": "assets/img/news/lnr/lnr-itogi-2026/market.webp",
+      "sourceSha256": "dbf3c11b55ec0560c7cfe92ed84a08122812f3173b5f4e2de87ed37744b921a4",
+      "derivedSha256": "72f4fe0889ebcf56ae9af55367214a1c57804b43956e7497a931cc4753b2af7c"
+    },
+    "assets/img/derived/news/lnr/lnr-itogi-2026/miners-480.webp": {
+      "source": "assets/img/news/lnr/lnr-itogi-2026/miners.webp",
+      "sourceSha256": "166322a77c53dcd8f8a679db5c2e51759d9785f3558d8032d0929b66de9eaf63",
+      "derivedSha256": "b574ab8f3a1cf8d96e34864283af444516591d6c985cd96cabb3991dc74e9175"
+    },
+    "assets/img/derived/news/lnr/lnr-itogi-2026/miners-960.webp": {
+      "source": "assets/img/news/lnr/lnr-itogi-2026/miners.webp",
+      "sourceSha256": "166322a77c53dcd8f8a679db5c2e51759d9785f3558d8032d0929b66de9eaf63",
+      "derivedSha256": "6de99623d95a0e44c4cac372917afc8305ef5dd053281f99a3dcdb67684a3ec0"
+    },
+    "assets/img/derived/news/lnr/lnr-itogi-2026/severodonetsk-480.webp": {
+      "source": "assets/img/news/lnr/lnr-itogi-2026/severodonetsk.webp",
+      "sourceSha256": "79064a40185f844ce92bc641f6705ffb250052179cbf0e53c6879c316fcd8782",
+      "derivedSha256": "0384f430fc88acde67d8524778b131ad4826858d331b38b666bc84b719476aa8"
+    },
+    "assets/img/derived/news/lnr/lnr-itogi-2026/severodonetsk-960.webp": {
+      "source": "assets/img/news/lnr/lnr-itogi-2026/severodonetsk.webp",
+      "sourceSha256": "79064a40185f844ce92bc641f6705ffb250052179cbf0e53c6879c316fcd8782",
+      "derivedSha256": "794560e2208a2ff9319c347c5c7d8ca6d9e194da2a428457f4bf0eec4a0c5d61"
+    },
     "assets/img/derived/news/lnr/posle-gosudarstva-2026-06-12/cover-480.webp": {
       "source": "assets/img/news/lnr/posle-gosudarstva-2026-06-12/cover.webp",
       "sourceSha256": "b6601a4808f1cacc329c21c10547f291849d0f1209ff561a913f6aa08861a42d",

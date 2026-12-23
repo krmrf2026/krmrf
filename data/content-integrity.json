@@ -56,7 +56,7 @@
     "/assessment/2026-06-21/": "c079c42a9ef745d948ce31f5da1a44c0719fb1ab89d3a922339b685ece70026b",
     "/news/reference/lnr-vyplaty-terakt-118-26/": "1114813ba85f44ceb8ee7cdad733989370c19445b8e57a8ec9ee0ab850e54839",
     "/assessment/2026-06-14/": "69f35b282182668f8e7a31fd6f8a6aabb13ae64842eed7d7d8bdaf91a2f02d58",
-    "/news/lnr/posle-gosudarstva-2026-06-12/": "3b4f5bd569a4a4223c01556215596014de81eb6db1032432bf7c85ff45c48bf0",
+    "/news/lnr/posle-gosudarstva-2026-06-12/": "ce2451ecd22997f21e2beb3ee07ae4f3c4f10d31938ed04491a384b7ad50a35b",
     "/news/svo/svo-2026-06-09/": "c56b3d335c433e9f38d73828a4838a1ad5c4c364cf58e3e9ac4812becca1f73a",
     "/assessment/2026-06-07/": "3b947e424b33aa6f3248afb449e409132bbbee32f699e3d2d6cc1740524e2172",
     "/news/kremennaya/krm-2026-06-06/": "f605e331a294c80fc8b98253026ec169f685650dd71bd94a4425293a4b47fd68",
@@ -123,8 +123,9 @@
     "/news/kremennaya/krm-2026-12-09/": "eaab031a1fc882f741ce83687c17a24960448a6a72a93a7a5c1630ca88082819",
     "/news/reference/kadastrovaya-ocenka-nedvizhimosti-lnr/": "9abde1689ea968d35ee6d38225646787fbbbe8f7e9fad49cf637362d2591156b",
     "/assessment/2026-12-13/": "4c96de97b74704bfe955d7916288eafa0a2ea37da7a1478bf7e9605bb448c477",
-    "/news/reference/nedvizhimost-lnr-itogi-2026/": "eaed0d6f4fc0b20d1267baaf0694df26b4c7b4f339be8e2e4935e96d22dc72e1",
-    "/news/civilian-impact/doroga-domoy-lnr/": "5c7d2a5b15a528a592eac8ef958105ae2aff1bca052478ab2352c985e05d2e65",
-    "/assessment/2026-12-20/": "a36e6ac29e885ffca59896774c01d8d264f3fbae74d22344ef131e28d0fe5536"
+    "/news/reference/nedvizhimost-lnr-itogi-2026/": "a589c5801655c39e838145ffc5adc3d77171e298e709dc8f7a7818846f954f7b",
+    "/news/civilian-impact/doroga-domoy-lnr/": "d32d89c72b0a0c169e11f67c148a30b2a2e4dd40cb4f5b930225d8b90550abfa",
+    "/assessment/2026-12-20/": "a36e6ac29e885ffca59896774c01d8d264f3fbae74d22344ef131e28d0fe5536",
+    "/news/lnr/lnr-itogi-2026/": "1688784f4be3b8d8084daaf5dcd7b773f893c3cdb4a7e48193a895659e847f2c"
   }
 }

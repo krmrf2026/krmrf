@@ -1,0 +1,78 @@
+/* ЛНР. Выпуск 03. Тема и сетка серии остаются общими. */
+.special-issue.lnr-2026 { font-variant-numeric: tabular-nums; }
+.special-issue.lnr-2026 :is(.yr-hero, .yr-stat, .lnr-table, .lnr-ref) { overflow-wrap: anywhere; }
+.special-issue.lnr-2026 .yr-hero h1 { font-size: clamp(1.48rem, 4vw, 2.45rem); text-wrap: balance; }
+.special-issue.lnr-2026 .lnr-table { display: table; width: 100%; margin: 1.6rem 0; border-collapse: collapse; table-layout: fixed; font-size: .9rem; line-height: 1.5; color: #233b35; }
+.special-issue.lnr-2026 :is(.lnr-table caption, .lnr-graph figcaption) { font-size: 1rem; line-height: 1.45; color: var(--yr-pine); text-align: left; padding: 0 0 .75rem; font-weight: 700; }
+.special-issue.lnr-2026 .lnr-table :is(td, th) { padding: .68rem .55rem; border: 1px solid #d5dacd; text-align: left; vertical-align: top; white-space: normal; }
+.special-issue.lnr-2026 .lnr-table thead th { background: var(--yr-pine); color: #fffaf0; }
+.special-issue.lnr-2026 .lnr-table tbody th { background: #e9eee7; color: var(--yr-pine); font-weight: 700; }
+.special-issue.lnr-2026 .lnr-table tr:nth-child(even) td { background: #f7f4ec; }
+.special-issue.lnr-2026 .lnr-stats th:first-child { width: 36%; }
+.special-issue.lnr-2026 .lnr-stats th:last-child { width: 25%; }
+.special-issue.lnr-2026 .lnr-towns th:first-child { width: 24%; }
+.special-issue.lnr-2026 .lnr-note { font-size: .9rem; color: #4a5750; }
+.special-issue.lnr-2026 .lnr-graph { margin: 1.5rem 0; padding: clamp(.85rem, 3vw, 1.5rem); background: #f8f5ed; border: 1px solid #d6ceba; border-radius: var(--yr-radius); break-inside: avoid; }
+.special-issue.lnr-2026 .lnr-bar { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .34rem .7rem; margin-top: .9rem; font-size: .93rem; line-height: 1.35; color: #224b3f; overflow-wrap: anywhere; }
+.special-issue.lnr-2026 .lnr-track { grid-column: 1/-1; height: .63rem; background: #e0dfd3; border-radius: 1rem; overflow: hidden; }
+.special-issue.lnr-2026 .lnr-track span { display: block; height: 100%; background: #226252; border-radius: 1rem; }
+.special-issue.lnr-2026 .lnr-bar:nth-of-type(even) .lnr-track span { background: #9c732e; }
+.special-issue.lnr-2026 .lnr-ref { margin: .55rem 0; padding: .1rem .85rem; background: #f6f3eb; border-radius: .55rem; border: 1px solid #dcdacb; }
+.special-issue.lnr-2026 .lnr-ref summary { padding: .85rem 0; cursor: pointer; color: #19493e; font-weight: 700; }
+.special-issue.lnr-2026 .lnr-ref li { font-size: .93rem; margin-bottom: .7rem; }
+.special-issue.lnr-2026 .lnr-ref small { color: #56584c; display: block; }
+.special-issue.lnr-2026 :is(a, summary):focus-visible { outline: 3px solid #946316; outline-offset: 3px; }
+.special-issue.lnr-2026 .lnr-promises th:first-child { width: 34%; }
+.special-issue.lnr-2026 .lnr-promises th:last-child { width: 26%; }
+.special-issue.lnr-2026 .lnr-promises td strong { color: #184a3c; }
+.special-issue.lnr-2026 .yr-first-links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.special-issue.lnr-2026 .lnr-more { background: #f9f8f2; }
+@media screen and (min-width: 1024px) {
+  .special-issue.lnr-2026 .yr-first-links { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .special-issue.lnr-2026 .yr-numbers:first-of-type .yr-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media screen and (max-width: 700px) {
+  .special-issue.lnr-2026 .lnr-table, .special-issue.lnr-2026 .lnr-table :is(tbody, caption, tr, td, th) { display: block; width: auto; max-width: 100%; }
+  .special-issue.lnr-2026 .lnr-table tr th:is(:first-child, :last-child) { width: auto; }
+  .special-issue.lnr-2026 .lnr-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .special-issue.lnr-2026 .lnr-table tr { margin: 0 0 .8rem; border: 1px solid #d5dacd; border-radius: .5rem; }
+  .special-issue.lnr-2026 .lnr-table :is(th, td) { border: 0; padding: .58rem .68rem; }
+  .special-issue.lnr-2026 .lnr-table td { border-top: 1px solid #e1e2d9; }
+  .special-issue.lnr-2026 .lnr-table td::before { content: attr(data-label); display: block; font-size: .78rem; font-weight: 700; color: #645028; }
+  .special-issue.lnr-2026 .lnr-table:not(.lnr-promises):not(.lnr-towns) td { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); align-items: baseline; gap: .5rem; }
+}
+@media print {
+  .special-issue.lnr-2026 :is(.lnr-table, .yr-chronology, .yr-finale) { break-inside: auto; overflow: visible; }
+  .special-issue.lnr-2026 .lnr-table :is(td, th) { color: #111; font-size: 9.5pt; padding: 4pt; background: none; }
+  .special-issue.lnr-2026 .lnr-table tr, .special-issue.lnr-2026 .lnr-ref li { break-inside: avoid; }
+  .special-issue.lnr-2026 .lnr-more > summary { display: none; }
+  .special-issue.lnr-2026 .lnr-ref { background: none; break-inside: auto; }
+  .special-issue.lnr-2026 .lnr-ref::details-content { content-visibility: visible; display: block; }
+  .special-issue.lnr-2026 .lnr-track { print-color-adjust: exact; }
+}
+/* Ширины по фактическим значениям и указанному максимуму каждой шкалы. */
+.special-issue.lnr-2026 .lnr-track .lnr-v1 { width: 62.2623%; }
+.special-issue.lnr-2026 .lnr-track .lnr-v2 { width: 37.7377%; }
+.special-issue.lnr-2026 .lnr-track .lnr-v3 { width: 82.9412%; }
+.special-issue.lnr-2026 .lnr-track .lnr-v4 { width: 27.2122%; }
+.special-issue.lnr-2026 .lnr-track .lnr-v5 { width: 27.2126%; }
+.special-issue.lnr-2026 .lnr-track .lnr-v6 { width: 49.6000%; }
+.special-issue.lnr-2026 .lnr-track .lnr-v7 { width: 17.0000%; }
+.special-issue.lnr-2026 .lnr-track .lnr-v8 { width: 33.4000%; }
+.special-issue.lnr-2026 .lnr-track .lnr-v9 { width: 56.0000%; }
+.special-issue.lnr-2026 .lnr-track .lnr-v10 { width: 44.0000%; }
+.special-issue.lnr-2026 .lnr-track .lnr-v11 { width: 32.0000%; }
+
+/* Фотографии выпуска 03: исходный кадр целиком, подписи и авторство. */
+.special-issue.lnr-2026 .lnr-photo { margin: 1.6rem auto; max-width: 100%; break-inside: avoid; }
+.special-issue.lnr-2026 .lnr-photo img { display: block; width: auto; max-width: 100%; height: auto; margin-inline: auto; object-fit: contain; border-radius: var(--yr-radius); }
+.special-issue.lnr-2026 .lnr-photo-cover { margin-block: 1.1rem 1.5rem; max-width: 38rem; }
+.special-issue.lnr-2026 .lnr-photo-portrait { max-width: 25rem; }
+.special-issue.lnr-2026 .lnr-photo figcaption { margin-top: .65rem; border-left: 2px solid var(--yr-gold); padding-left: .85rem; text-wrap: pretty; color: var(--yr-pine); }
+.special-issue.lnr-2026 .lnr-photo-credit { display: block; margin-top: .2rem; font-size: .92em; color: var(--yr-muted); }
+@media print {
+  .special-issue.lnr-2026 .lnr-photo { max-width: 135mm; margin-block: 5mm; }
+  .special-issue.lnr-2026 .lnr-photo-cover { max-width: 125mm; }
+  .special-issue.lnr-2026 .lnr-photo-portrait { max-width: 80mm; }
+  .special-issue.lnr-2026 .lnr-photo figcaption { font-size: 9pt; }
+}

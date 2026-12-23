@@ -149,7 +149,8 @@
     "assessment-2026-12-13": "assessment-2026-12-13",
     "nedvizhimost-lnr-itogi-2026": "nedvizhimost-lnr-itogi-2026",
     "doroga-domoy-lnr": "doroga-domoy-lnr",
-    "assessment-2026-12-20": "assessment-2026-12-20"
+    "assessment-2026-12-20": "assessment-2026-12-20",
+    "lnr-itogi-2026": "lnr-itogi-2026"
   },
   "notes": "Existing campaigns preserve the previous generator URL slug. New publication campaigns use immutable metadata id. Keep old ids and overrides after URL changes."
 }
