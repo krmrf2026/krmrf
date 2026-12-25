@@ -1,5 +1,38 @@
 [
   {
+    "id": "bpla-lnr-itogi-2026",
+    "type": "article",
+    "schemaType": "Article",
+    "title": "БПЛА в ЛНР. Итоги 2026 года",
+    "seoTitle": "БПЛА в ЛНР. Итоги 2026 года",
+    "seoDescription": "Гражданские последствия атак БПЛА в ЛНР в 2026 году: Старобельск, Юбилейное, Лисичанск, Кременная, транспорт и энергетика.",
+    "url": "/news/civilian-impact/bpla-lnr-itogi-2026/",
+    "section": "civilian-impact",
+    "datePublished": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "status": null,
+    "excerpt": "Годовая хроника гражданских последствий: Старобельск, Юбилейное, пассажирский транспорт, жильё, свет и связь.",
+    "image": "/assets/img/news/civilian-impact/bpla-lnr-2026-11-14/cover-luhansk-bus-truck-1440.webp",
+    "imageAlt": "Повреждённый гражданский транспорт в Луганске",
+    "period": "1 января — 24 декабря 2026 года",
+    "topics": [
+      "daily",
+      "infrastructure",
+      "civilian-impact",
+      "history"
+    ],
+    "locations": [
+      "ЛНР",
+      "Кременная"
+    ],
+    "seoKeywords": [
+      "БПЛА в ЛНР 2026",
+      "Старобельск",
+      "Юбилейное Луганск",
+      "гражданские последствия"
+    ]
+  },
+  {
     "id": "assessment-2026-12-20",
     "type": "assessment",
     "title": "Оценка боевых действий СВО: Восточный ТВД, 14–20 декабря 2026",

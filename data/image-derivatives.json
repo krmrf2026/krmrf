@@ -1951,6 +1951,16 @@
       "sourceSha256": "85e93429dfe765e0b17f3bfea5ed0f143e7e7988c8e27bd70d7d14506e33cc50",
       "derivedSha256": "1e1d8d5e31e1ca2f12a7cfb0658eea67e7d9c0f56cf0e0880c27894c9d01b070"
     },
+    "assets/img/derived/news/civilian-impact/bpla-lnr-2026-11-14/cover-luhansk-bus-truck-1440-480.webp": {
+      "source": "assets/img/news/civilian-impact/bpla-lnr-2026-11-14/cover-luhansk-bus-truck-1440.webp",
+      "sourceSha256": "152f4de4b89d03b22fa1dd1f6d6bcc5f299b0b5a029e36e0c5884ab7cc96d552",
+      "derivedSha256": "d8ff9a3fe54422f6096f9a07ba61475f1a82e5c7aae529318d945509a530b392"
+    },
+    "assets/img/derived/news/civilian-impact/bpla-lnr-2026-11-14/cover-luhansk-bus-truck-1440-960.webp": {
+      "source": "assets/img/news/civilian-impact/bpla-lnr-2026-11-14/cover-luhansk-bus-truck-1440.webp",
+      "sourceSha256": "152f4de4b89d03b22fa1dd1f6d6bcc5f299b0b5a029e36e0c5884ab7cc96d552",
+      "derivedSha256": "b3e4d903df6ccdb1397e9b6fc4780392b0f89df7312958556572bc339ba2e070"
+    },
     "assets/img/derived/news/civilian-impact/bpla-lnr-2026-11-14/cover-luhansk-bus-truck-480.webp": {
       "source": "assets/img/news/civilian-impact/bpla-lnr-2026-11-14/cover-luhansk-bus-truck.jpg",
       "sourceSha256": "e15f00348d813518c2cb81aaf98b228a25038ca41c0048a5b4d40a82c54dcf0e",
@@ -1961,6 +1971,16 @@
       "sourceSha256": "e15f00348d813518c2cb81aaf98b228a25038ca41c0048a5b4d40a82c54dcf0e",
       "derivedSha256": "70a3ee5a9c828e6b553b5db01b335123d388a0dcb3f3db444637d5114c1892b8"
     },
+    "assets/img/derived/news/civilian-impact/bpla-lnr-2026-11-14/fire-service-lisichansk-1440-480.webp": {
+      "source": "assets/img/news/civilian-impact/bpla-lnr-2026-11-14/fire-service-lisichansk-1440.webp",
+      "sourceSha256": "c32ace448ab5c75a3fe10b5eb716ba43b9431c0b0eef773dd2a41b0cea6de412",
+      "derivedSha256": "bd30d4c90b3cf090dff1d44e86a19250b06991d86d61ec2899c2829fc8e06f38"
+    },
+    "assets/img/derived/news/civilian-impact/bpla-lnr-2026-11-14/fire-service-lisichansk-1440-960.webp": {
+      "source": "assets/img/news/civilian-impact/bpla-lnr-2026-11-14/fire-service-lisichansk-1440.webp",
+      "sourceSha256": "c32ace448ab5c75a3fe10b5eb716ba43b9431c0b0eef773dd2a41b0cea6de412",
+      "derivedSha256": "7344c9f7f0287836bd5deb621e481297c2aebfc14bcbe1bf02e58fdab183071f"
+    },
     "assets/img/derived/news/civilian-impact/bpla-lnr-2026-11-14/fire-service-lisichansk-480.webp": {
       "source": "assets/img/news/civilian-impact/bpla-lnr-2026-11-14/fire-service-lisichansk.jpg",
       "sourceSha256": "839a41c7826902aee472055ee8ce8bcff9b1a6196fdbbf5cde2f364a068e0cd5",
@@ -1970,6 +1990,16 @@
       "source": "assets/img/news/civilian-impact/bpla-lnr-2026-11-14/fire-service-lisichansk.jpg",
       "sourceSha256": "839a41c7826902aee472055ee8ce8bcff9b1a6196fdbbf5cde2f364a068e0cd5",
       "derivedSha256": "03f4969477705429d21693982f3ee85369b32c32173aace7a504bb50cc467856"
+    },
+    "assets/img/derived/news/civilian-impact/bpla-lnr-2026-11-14/housing-pervomaysk-1200-480.webp": {
+      "source": "assets/img/news/civilian-impact/bpla-lnr-2026-11-14/housing-pervomaysk-1200.webp",
+      "sourceSha256": "602c6996a1e9427ade733d183d49d6c4ec8e7050f883dd47a4fb99c750e85057",
+      "derivedSha256": "7c29fbb4e9c97bbb636d39c7c9df152e5c0667ede5a3a4620b38c495329f4b93"
+    },
+    "assets/img/derived/news/civilian-impact/bpla-lnr-2026-11-14/housing-pervomaysk-1200-960.webp": {
+      "source": "assets/img/news/civilian-impact/bpla-lnr-2026-11-14/housing-pervomaysk-1200.webp",
+      "sourceSha256": "602c6996a1e9427ade733d183d49d6c4ec8e7050f883dd47a4fb99c750e85057",
+      "derivedSha256": "0bd6cdd6b14e2155889b6938b6dc2052b98a976863fb7a2bce841c675946a50b"
     },
     "assets/img/derived/news/civilian-impact/bpla-lnr-2026-11-14/housing-pervomaysk-480.webp": {
       "source": "assets/img/news/civilian-impact/bpla-lnr-2026-11-14/housing-pervomaysk.jpg",
@@ -1985,6 +2015,11 @@
       "source": "assets/img/news/civilian-impact/bpla-lnr-2026-11-14/road-protection.jpg",
       "sourceSha256": "da8fd600b32554c39868e4dc912e578e264be50fb53323d40a298e9b2b117099",
       "derivedSha256": "501814a4b1add5425fcefeeac5521e8b20a4f50c4a53875978b56bb229cdb240"
+    },
+    "assets/img/derived/news/civilian-impact/bpla-lnr-itogi-2026/trend-480.webp": {
+      "source": "assets/img/news/civilian-impact/bpla-lnr-itogi-2026/trend.svg",
+      "sourceSha256": "74bc3bd68cd8b29006772858c437d735704c7d4eaf064a32f7d15684e9d10982",
+      "derivedSha256": "e498549fff1a470cf856b05445ef6683587dcfcbe32eaab5329db90dd3490a2a"
     },
     "assets/img/derived/news/civilian-impact/budushchee-donbassa-posle-svo/cover-480.webp": {
       "source": "assets/img/news/civilian-impact/budushchee-donbassa-posle-svo/cover.webp",
