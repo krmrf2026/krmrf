@@ -8,7 +8,7 @@ dl.article-meta { display: flex; flex-wrap: wrap; gap: .7rem 1.5rem; }
 dl.article-meta div { display: grid; }
 dl.article-meta dt { font-weight: 800; color: var(--color-text); }
 dl.article-meta dd { margin: 0; }
-.article p, .article li { overflow-wrap: anywhere; }
+.article :is(p,li,h2,h3,h4){overflow-wrap:anywhere}
 .article > p:not(.eyebrow):not(.meta):not(.article-meta), .article section > p, .article section > ul, .article section > ol { max-width: 72ch; }
 .article h2 { margin: 2.6rem 0 1rem; padding-top: .15rem; font-size: var(--text-2xl); line-height: 1.22; letter-spacing: -.025em; }
 .article h3 { margin: 2rem 0 .7rem; font-size: var(--text-xl); line-height: 1.28; }

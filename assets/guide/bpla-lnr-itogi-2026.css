@@ -1,0 +1,4 @@
+/* The wide table uses the existing mobile scroll behaviour at every screen width. */
+@media screen {
+  .article.year-review #themes table { display: block; overflow-x: auto; white-space: normal; }
+}

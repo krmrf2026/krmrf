@@ -75,6 +75,28 @@ for (const viewport of [
   });
 }
 
+test('узкие заголовки и широкая таблица спецвыпуска не расширяют страницу', async ({ page }) => {
+  await blockExternalRequests(page);
+  for (const [route, widths] of [
+    ['/news/reference/nasledstvo-nedvizhimost-lnr/', [320, 360, 390]],
+    ['/news/svo/svo-2026-05-06/', [320, 360, 390]],
+    ['/news/civilian-impact/bpla-lnr-itogi-2026/', [320, 701, 720, 768, 820, 900, 1024, 1440]]
+  ]) {
+    for (const width of widths) {
+      await page.setViewportSize({ width, height: 844 });
+      await page.goto(route, { waitUntil: 'domcontentloaded' });
+      const overflow = await page.evaluate(() =>
+        document.documentElement.scrollWidth - document.documentElement.clientWidth);
+      expect(overflow, `${route} @ ${width}px`).toBeLessThanOrEqual(1);
+      if (route.includes('bpla-lnr-itogi-2026')) {
+        const fit = await page.locator('#themes table').evaluate(table =>
+          table.getBoundingClientRect().right - table.parentElement.getBoundingClientRect().right);
+        expect(fit, `таблица @ ${width}px`).toBeLessThanOrEqual(1);
+      }
+    }
+  }
+});
+
 test('мобильное меню открывается, закрывается по Escape и возвращает фокус', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await blockExternalRequests(page);
