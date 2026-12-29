@@ -10,12 +10,15 @@ import { cardImageSizes } from './lib/image-sizes.mjs';
 import { encodeSearchTerms } from './lib/search-index.mjs';
 import { todayIso, requiresReview, reviewLabelAssetVersion } from './lib/guide-freshness.mjs';
 import { yearReview2026, syncYearCardStyle } from './lib/year-review-2026.mjs';
+import { publicationAsOf } from './lib/publication-preview.mjs';
 import { sortNewest, selectHome, selectItems } from './lib/catalog.mjs';
 import { syncChronicleStatus } from './lib/chronicle-status.mjs';
 import { dossierEventIssues, syncDossierEvents } from './lib/dossier-events.mjs';
 
 const ROOT = path.resolve(process.cwd());
 const FRESHNESS_DATE = process.env.KRM_FRESHNESS_DATE || todayIso();
+const PUBLICATION_DATE = publicationAsOf();
+if (PUBLICATION_DATE > todayIso()) console.log('Quality: предпросмотр выпусков на ' + PUBLICATION_DATE + ' (не публикация).');
 
 const read = file => fs.readFileSync(path.join(ROOT, file), 'utf8');
 const write = (file, content) => fs.writeFileSync(path.join(ROOT, file), content, 'utf8');
@@ -594,7 +597,7 @@ for (const file of listHtmlFiles(ROOT)) {
   write(file, removeVisibleBuildMeta(html));
 }
 
-const annual = yearReview2026(readJson('editorial/year-review-2026.json'), pages);
+const annual = yearReview2026(readJson('editorial/year-review-2026.json'), pages, PUBLICATION_DATE);
 const dossierEvents = readJson('data/dossier-events.json');
 const eventErrors = dossierEventIssues(dossierEvents, pages, FRESHNESS_DATE);
 if (eventErrors.length) throw new Error(eventErrors.join('\n'));
@@ -687,11 +690,11 @@ let home = read('index.html');
 const usedHomeUrls = new Set();
 for (const group of ['important', 'assessment', 'kremennaya', 'guide', 'dossier']) {
   const key = `home:${group}`;
-  const items = selectHome(enriched, group, usedHomeUrls);
+  const items = selectHome(enriched, group, usedHomeUrls, PUBLICATION_DATE);
   home = replaceCatalog(home, key, items);
   items.forEach(item => usedHomeUrls.add(item.url));
 }
-const [latestAssessment] = selectHome(enriched, 'assessment');
+const [latestAssessment] = selectHome(enriched, 'assessment', new Set(), PUBLICATION_DATE);
 const zones = readJson('data/zones.geojson');
 if (latestAssessment) {
   const actions = [

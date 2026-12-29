@@ -39,6 +39,10 @@ jobs:
       - run: npm ci
       - run: npx playwright install --with-deps chromium
       - run: npm run check
+        env:
+          # One-day rehearsal for the approved 30 December release; never inherited by Pages.
+          # Once Moscow reaches this date, the helper automatically uses the real day.
+          KRM_PUBLICATION_PREVIEW_DATE: ${{ github.ref == 'refs/heads/noviy-sait' && '2026-12-30' || '' }}
       - name: Record public file checksums
         shell: bash
         run: |

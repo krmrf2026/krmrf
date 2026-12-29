@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { selectHome, selectItems } from '../../tools/lib/catalog.mjs';
 import { yearReview2026, syncYearCardStyle } from '../../tools/lib/year-review-2026.mjs';
+import { publicationAsOf } from '../../tools/lib/publication-preview.mjs';
 import { laterChronicle, syncChronicleStatus } from '../../tools/lib/chronicle-status.mjs';
 import { dossierEventIssues, renderDossierEvents } from '../../tools/lib/dossier-events.mjs';
 import { requiresReview, guideFreshnessState } from '../../tools/lib/guide-freshness.mjs';
@@ -132,4 +133,30 @@ test('the cover stylesheet is only present while an index shows special issues',
   assert.match(styled, /year-review-2026-cards\.css/);
   assert.equal(syncYearCardStyle(styled), styled);
   assert.equal(syncYearCardStyle(styled.replace(card, '')), head);
+});
+
+test('preview admits the next Moscow day only in noviy-sait Quality and expires automatically', () => {
+  const actual = '2026-12-29';
+  const preview = '2026-12-30';
+  const env = { GITHUB_ACTIONS: 'true', GITHUB_REF: 'refs/heads/noviy-sait',
+    GITHUB_WORKFLOW: 'Quality', KRM_PUBLICATION_PREVIEW_DATE: preview };
+  assert.equal(publicationAsOf(actual, {}), actual);
+  assert.equal(publicationAsOf(actual, env), preview);
+  assert.equal(publicationAsOf(preview, env), preview);
+  assert.equal(publicationAsOf('2026-12-31', env), '2026-12-31');
+  for (const override of [
+    { GITHUB_REF: 'refs/heads/main' },
+    { GITHUB_REF: 'refs/heads/other' },
+    { GITHUB_WORKFLOW: 'Deploy GitHub Pages' },
+    { GITHUB_ACTIONS: undefined },
+    { KRM_PUBLICATION_PREVIEW_DATE: '2026-12-31' },
+    { KRM_PUBLICATION_PREVIEW_DATE: '2026-02-30' }
+  ]) assert.throws(() => publicationAsOf(actual, { ...env, ...override }));
+  const pages = [{ id: 'five', title: 'Issue 05', url: '/five/',
+    type: 'article', datePublished: preview }];
+  const plan = [{ id: 'five', title: 'Issue 05' }];
+  assert.throws(() => yearReview2026(plan, pages, publicationAsOf(actual, {})), /Будущий выпуск/);
+  assert.equal(yearReview2026(plan, pages, publicationAsOf(actual, env)).published.get('five'), '01 / 01');
+  assert.deepEqual(selectHome(pages, 'important', new Set(), publicationAsOf(actual, {})), []);
+  assert.deepEqual(selectHome(pages, 'important', new Set(), publicationAsOf(actual, env)), pages);
 });

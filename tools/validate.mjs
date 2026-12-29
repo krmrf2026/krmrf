@@ -7,6 +7,7 @@ import { cspForFile, REFERRER_POLICY } from './lib/hosting.mjs';
 import { checkUniformity } from './lib/check-uniformity.mjs';
 import { decodeSearchTerms } from './lib/search-index.mjs';
 import { yearReview2026, syncYearCardStyle } from './lib/year-review-2026.mjs';
+import { publicationAsOf } from './lib/publication-preview.mjs';
 import { selectHome, selectItems } from './lib/catalog.mjs';
 import { escapeHtml as escapeHtmlForValidation } from './lib/html-fragments.mjs';
 import { CHRONICLE_SERIES, chronicleStatus } from './lib/chronicle-status.mjs';
@@ -35,6 +36,7 @@ const readJson = file => JSON.parse(read(file));
 const TYPES = new Set(Object.keys(TYPE_LABELS));
 const SECTIONS = new Set(Object.keys(SECTION_LABELS));
 const TODAY = todayIso();
+const PUBLICATION_DATE = publicationAsOf(TODAY);
 const GUIDE_STATUSES = new Set(['current', 'review-due', 'superseded', 'archived']);
 
 const decodeEntities = value => String(value || '')
@@ -466,7 +468,7 @@ for (const [file, keys] of Object.entries(requiredCatalogs)) {
 }
 
 try {
-  const annual = yearReview2026(readJson('editorial/year-review-2026.json'), pages);
+  const annual = yearReview2026(readJson('editorial/year-review-2026.json'), pages, PUBLICATION_DATE);
   for (const item of pages.filter(page => annual.published.has(page.id))) {
     const html = read(item.url.slice(1) + 'index.html');
     if (html !== annual.sync(html, item)) errors.push(item.id + ': дата или навигация серии не совпадает с каталогом.');
@@ -488,7 +490,7 @@ for (const [key, expectedCount] of expectedHomeCounts) {
   const cardUrls = [...block.matchAll(/<article\b[^>]*class=["'][^"']*\bmaterial-card\b[^"']*["'][^>]*>[\s\S]*?<h2\b[^>]*>\s*<a\b[^>]*href=["']([^"']+)/gi)]
     .map(match => match[1]);
   if (cardUrls.length !== expectedCount) errors.push(`index.html: блок ${key} должен содержать ${expectedCount} карточек, сейчас ${cardUrls.length}.`);
-  const expectedUrls = selectHome(pages, key.slice(5), seenHomeUrls).map(item => item.url);
+  const expectedUrls = selectHome(pages, key.slice(5), seenHomeUrls, PUBLICATION_DATE).map(item => item.url);
   if (JSON.stringify(cardUrls) !== JSON.stringify(expectedUrls)) errors.push(`index.html: устаревший состав или порядок карточек ${key}. Выполните npm run build.`);
   for (const url of cardUrls) {
     if (seenHomeUrls.has(url)) errors.push(`index.html: материал ${url} повторяется в нескольких блоках главной.`);
