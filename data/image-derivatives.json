@@ -2408,8 +2408,13 @@
     },
     "assets/img/derived/news/kremennaya/kremennaya-itogi-2026/cover-480.webp": {
       "source": "assets/img/news/kremennaya/kremennaya-itogi-2026/cover.webp",
-      "sourceSha256": "ea6c33d5267d0e8ea98d8b271bfd122ff57d8a1f07909c3296a41d99a537eb89",
-      "derivedSha256": "33907f0c03063062f98b81126ec9f986881474d95e5f39c7ff45dd713208f886"
+      "sourceSha256": "c1d592b6e917e01b0416061749ec24327691b0efa2e99bd991b75d0fa5ccf0d2",
+      "derivedSha256": "7d7d6861a270c1f6af45a2b7fbb72b2ca58fb21137c3572a311b731fae63d427"
+    },
+    "assets/img/derived/news/kremennaya/kremennaya-itogi-2026/cover-960.webp": {
+      "source": "assets/img/news/kremennaya/kremennaya-itogi-2026/cover.webp",
+      "sourceSha256": "c1d592b6e917e01b0416061749ec24327691b0efa2e99bd991b75d0fa5ccf0d2",
+      "derivedSha256": "bd55f16419928a01b154e42245a2765743401ba12e9a36b3e037d0f1eb535d5e"
     },
     "assets/img/derived/news/kremennaya/kremennaya-itogi-2026/crew-480.webp": {
       "source": "assets/img/news/kremennaya/kremennaya-itogi-2026/crew.webp",
