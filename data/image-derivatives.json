@@ -2406,6 +2406,76 @@
       "sourceSha256": "004eca925114c3d34a2c15e085a33a53e0a8c9b09529e8fed9fd3beec5ab7088",
       "derivedSha256": "90b9f36b56dd797efcc648086c2d600b31d58b85e4964d56f94045c99cf5079e"
     },
+    "assets/img/derived/news/kremennaya/kremennaya-itogi-2026/cover-480.webp": {
+      "source": "assets/img/news/kremennaya/kremennaya-itogi-2026/cover.webp",
+      "sourceSha256": "ea6c33d5267d0e8ea98d8b271bfd122ff57d8a1f07909c3296a41d99a537eb89",
+      "derivedSha256": "33907f0c03063062f98b81126ec9f986881474d95e5f39c7ff45dd713208f886"
+    },
+    "assets/img/derived/news/kremennaya/kremennaya-itogi-2026/crew-480.webp": {
+      "source": "assets/img/news/kremennaya/kremennaya-itogi-2026/crew.webp",
+      "sourceSha256": "52234c399413a0a8f05b1a7ec401c742829001d6a09ad25184d13b409cbe970d",
+      "derivedSha256": "8501c1f0bb5b619c217b87e57fc95ba257dd49b9b71e8efb891705d4ea1e2250"
+    },
+    "assets/img/derived/news/kremennaya/kremennaya-itogi-2026/memorial-480.webp": {
+      "source": "assets/img/news/kremennaya/kremennaya-itogi-2026/memorial.webp",
+      "sourceSha256": "e8a4975fa5b0bc7395f6c9b5d36e2c1752059955d92b4e7520e9a964076813a0",
+      "derivedSha256": "0df0ef6067bba4c49323b009be56d00d98fd780f77ff4de40d0d7a71d12ca9a5"
+    },
+    "assets/img/derived/news/kremennaya/kremennaya-itogi-2026/memorial-960.webp": {
+      "source": "assets/img/news/kremennaya/kremennaya-itogi-2026/memorial.webp",
+      "sourceSha256": "e8a4975fa5b0bc7395f6c9b5d36e2c1752059955d92b4e7520e9a964076813a0",
+      "derivedSha256": "e56bd6480bde81b053a7615c7789e950eb04bf6cf7c0fd2c70ed6782b22711e4"
+    },
+    "assets/img/derived/news/kremennaya/kremennaya-itogi-2026/power-480.webp": {
+      "source": "assets/img/news/kremennaya/kremennaya-itogi-2026/power.webp",
+      "sourceSha256": "0a881a94044d0f4f6e5547a906c8e4801143fdabff63fc64e345eb1ec13e35fe",
+      "derivedSha256": "952cf66a1c60e34f55a0a1efcfdc461b0e8a92d3a48ef7bf449c1ae67f1fa4ae"
+    },
+    "assets/img/derived/news/kremennaya/kremennaya-itogi-2026/roof-480.webp": {
+      "source": "assets/img/news/kremennaya/kremennaya-itogi-2026/roof.webp",
+      "sourceSha256": "a80dbf86468340cea92439183043228bfe62375bf9cdff8613d2bd339e3f7905",
+      "derivedSha256": "f13101a2a056cc7c5258478fc87d46ec2b20ae731eda9dc1e32d76b0bff88a92"
+    },
+    "assets/img/derived/news/kremennaya/kremennaya-itogi-2026/roof-960.webp": {
+      "source": "assets/img/news/kremennaya/kremennaya-itogi-2026/roof.webp",
+      "sourceSha256": "a80dbf86468340cea92439183043228bfe62375bf9cdff8613d2bd339e3f7905",
+      "derivedSha256": "1e2d58ede8ebb8e8e6cbf0022b017f676f6e149f66f094bde98da70e75d4135d"
+    },
+    "assets/img/derived/news/kremennaya/kremennaya-itogi-2026/street-480.webp": {
+      "source": "assets/img/news/kremennaya/kremennaya-itogi-2026/street.webp",
+      "sourceSha256": "112f6af9a034a4d37b6b5e47033ea9bfdbaa82324ac9d3f260ac281952fe24ab",
+      "derivedSha256": "d2a68b60857638573f04e3685d431c2fc87ebd68e2fff6de3cb4c326e6ee511c"
+    },
+    "assets/img/derived/news/kremennaya/kremennaya-itogi-2026/team-480.webp": {
+      "source": "assets/img/news/kremennaya/kremennaya-itogi-2026/team.webp",
+      "sourceSha256": "364b29424aee407e8abe4f673e30b80e4db2214f5456ffa9994078c2ea2f80c9",
+      "derivedSha256": "e5d7c2584e661d8adcace89d54538333b28cc55409cfe86158a0187d75860f44"
+    },
+    "assets/img/derived/news/kremennaya/kremennaya-itogi-2026/team-960.webp": {
+      "source": "assets/img/news/kremennaya/kremennaya-itogi-2026/team.webp",
+      "sourceSha256": "364b29424aee407e8abe4f673e30b80e4db2214f5456ffa9994078c2ea2f80c9",
+      "derivedSha256": "bc27a2d60e997ae6f8d792a7d28c16be2e2d1ce3d1e2d5700c1d37e07f7a7204"
+    },
+    "assets/img/derived/news/kremennaya/kremennaya-itogi-2026/tractor-480.webp": {
+      "source": "assets/img/news/kremennaya/kremennaya-itogi-2026/tractor.webp",
+      "sourceSha256": "87226eba8610d15254982213be52a0c48176c2a03473ac23bd88912ca3634f61",
+      "derivedSha256": "cf066cf9852c12eff3147e0f5adbcd82aed701aec180daba11673b6d4fd828c8"
+    },
+    "assets/img/derived/news/kremennaya/kremennaya-itogi-2026/tractor-960.webp": {
+      "source": "assets/img/news/kremennaya/kremennaya-itogi-2026/tractor.webp",
+      "sourceSha256": "87226eba8610d15254982213be52a0c48176c2a03473ac23bd88912ca3634f61",
+      "derivedSha256": "e912c0b96d12908a06534e5304a49fc06e2a534ac7bac28f48c9baf0c2593955"
+    },
+    "assets/img/derived/news/kremennaya/kremennaya-itogi-2026/tulips-480.webp": {
+      "source": "assets/img/news/kremennaya/kremennaya-itogi-2026/tulips.webp",
+      "sourceSha256": "ed1427cac245168cf534cb32d876c94efacd4054ecf4ae9e5facdb4a3eecf395",
+      "derivedSha256": "69aef4b222958f925a45264d826100a9dca123639ee0990f6b0f9467faaf2137"
+    },
+    "assets/img/derived/news/kremennaya/kremennaya-itogi-2026/welder-480.webp": {
+      "source": "assets/img/news/kremennaya/kremennaya-itogi-2026/welder.webp",
+      "sourceSha256": "dba10c9db8d21d1702c26facc90e79d797a542de7f1308b105de69c1bc426010",
+      "derivedSha256": "3e5b5ded948773a199e9cc0624af402f204db7bad8e098ef62c15c8bce12c32a"
+    },
     "assets/img/derived/news/kremennaya/kremenskie-lesa-2022-2025/00-cover-anon-480.webp": {
       "source": "assets/img/news/kremennaya/kremenskie-lesa-2022-2025/00-cover-anon.png",
       "sourceSha256": "daf03b07f306732c9b3b77af00577eb9fa560e2110290dfd6933ea960f2668eb",

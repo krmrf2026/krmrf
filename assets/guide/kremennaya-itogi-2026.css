@@ -1,0 +1,85 @@
+/* Только выпуск 05/06. Значения долей = число текстов / все сводки осени. */
+.special-issue .k05-deck{font:600 clamp(1.1rem,2.3vw,1.33rem)/1.48 Georgia,serif;color:var(--yr-pine);text-align:center;max-width:36em;margin:1.55rem auto}
+.special-issue .k05-chart,.special-issue .k05-fold{background:#f9f6ee;border:1px solid #d8ceba;border-radius:12px;padding:clamp(.85rem,3vw,1.5rem);margin:1.5rem 0}
+.special-issue .k05-chart figcaption{font-size:1rem;text-align:left;color:#384d41;line-height:1.55;margin:0}
+.special-issue .k05-chart figcaption strong{font:700 1.28rem/1.4 Georgia,serif;color:#183f33}
+.special-issue .k05-chart .k05-label{font-weight:700;margin:1.15rem 0 .2rem}
+.special-issue .k05-row{display:flex;justify-content:space-between;gap:.3rem;flex-wrap:wrap;font-variant-numeric:tabular-nums;font-size:.93rem;color:#1c3c32}
+.special-issue .k05-track{background:#e6e0d2;height:.65rem;margin:.28rem 0 .6rem;border-radius:.25rem}
+.special-issue .k05-track span{display:block;height:100%;background:#305947;border-radius:inherit}
+.special-issue :is(.k05-c00,.k05-c10) span{background:#a67a36}
+.special-issue .k05-c00 span{width:calc(100% * 30 / 34)}
+.special-issue .k05-c01 span{width:calc(100% * 39 / 44)}
+.special-issue .k05-c10 span{width:calc(100% * 8 / 34)}
+.special-issue .k05-c11 span{width:calc(100% * 29 / 44)}
+.special-issue .k05-chart .k05-note{font-size:.91rem;color:#47534b;margin:1rem 0 0}
+.special-issue .k05-fold summary{font-weight:700;color:#214735;cursor:pointer;line-height:1.55;padding:.25rem}
+.special-issue .k05-fold summary:focus-visible{outline:3px solid #906023;outline-offset:3px}
+.special-issue .k05-fold[open] summary{margin-bottom:1rem}
+.special-issue .k05-fold a{overflow-wrap:anywhere}
+.special-issue .k05-table{width:100%;border-collapse:collapse;margin:1.8rem 0;font-size:.96rem;line-height:1.5;table-layout:fixed;display:table}
+.special-issue .k05-table :is(th,td){white-space:normal;overflow-wrap:anywhere;vertical-align:top;text-align:left;padding:.78rem;border:1px solid #d8ceba}
+.special-issue .k05-table caption{font:700 1.22rem/1.4 Georgia,serif;text-align:left;margin:0 0 .75rem;color:#234234}
+.special-issue .k05-table thead th{background:#254539;color:#fff}
+.special-issue .k05-table thead th:first-child{width:22%}
+.special-issue .k05-table tbody th{background:#f5f0e4;color:#254539}
+.special-issue .k05-table td span{display:none}
+.special-issue .yr-finale strong{color:inherit}
+@media screen and (max-width:720px){
+.special-issue .yr-first-links{grid-template-columns:minmax(0,1fr)}
+.special-issue .yr-first-links a{min-height:2.8rem}
+.special-issue .k05-table,.special-issue .k05-table :is(caption,tbody,tr,th,td){display:block;max-width:100%;width:100%;box-sizing:border-box}
+.special-issue .k05-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.special-issue .k05-table tr{margin-bottom:.9rem}
+.special-issue .k05-table td{border-top:0}
+.special-issue .k05-table td span{display:block;font-size:.82rem;color:#715426;font-weight:700;margin-bottom:.25rem}
+}
+@media print{
+.special-issue .k05-chart,.special-issue .k05-table tr{break-inside:avoid}
+.special-issue .k05-table{font-size:9pt}
+.special-issue .k05-table thead th{color:black;background:white}
+.special-issue .k05-track{print-color-adjust:exact}
+.special-issue .k05-fold:not([open])::details-content{display:block;content-visibility:visible}
+.special-issue .k05-fold,.special-issue .yr-chronology,.special-issue .yr-finale{break-inside:auto;page-break-inside:auto}
+}
+.special-issue .k05-voice{box-sizing:border-box;margin:1.55rem 0;padding:.9rem clamp(.85rem,3vw,1.35rem);border:0;border-left:3px solid #ac8b4e;background:#f7f3e8;border-radius:0 .55rem .55rem 0;break-inside:avoid}
+.special-issue .k05-voice p{font:italic 500 clamp(1.16rem,3vw,1.42rem)/1.55 Georgia,serif;color:#1d4437;letter-spacing:normal;margin:0;text-align:left;overflow-wrap:anywhere}
+.special-issue .k05-voice:before,.special-issue .k05-voice:after{content:none}
+.special-issue .k05-fold .k05-chart{padding:0;border:0;background:transparent}
+@media print{.special-issue .k05-voice{background:none;border-left:2px solid #555}.special-issue .k05-voice p{color:#111;font-size:12pt}.special-issue .k05-fold .k05-chart{break-inside:avoid}}
+
+/* Фоторяд выпуска 05. Кадры показываются целиком. */
+.special-issue figure.k05-photo{max-width:100%;margin:1.75rem auto;break-inside:avoid}
+.special-issue .k05-photo img{display:block;width:100%;height:auto;object-fit:contain;border-radius:var(--yr-radius)}
+.special-issue .k05-photo figcaption{margin-top:.72rem;border-left:2px solid var(--yr-gold);padding-left:.78rem;font-size:.91rem;line-height:1.44;color:var(--yr-pine);text-wrap:pretty}
+.special-issue .k05-credit{display:block;font-size:.91em;color:var(--yr-muted);margin:.14rem 0 0}
+.special-issue .k05-photo.k05-tall{max-width:25rem}
+.special-issue .k05-photo.k05-cover{max-width:36rem;margin-top:1.15rem}
+.special-issue .k05-photo.k05-cover.k05-tall{max-width:28rem}
+.special-issue .k05-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.58rem,2.3vw,1.2rem);margin:1.8rem auto;break-inside:avoid}
+.special-issue .k05-pair .k05-photo{margin:0}
+.special-issue .k05-aside{display:grid;align-items:center;gap:1.45rem;grid-template-columns:35fr 65fr;margin:1.8rem 0}
+.special-issue .k05-aside > *{min-width:0}
+.special-issue .k05-aside .k05-photo{margin:0 auto}
+.special-issue .k05-aside p:first-child{margin-top:0}
+.special-issue .k05-aside :is(p,blockquote):last-child{margin-bottom:0}
+.special-issue .k05-with-tulips{grid-template-columns:60fr 40fr}
+.special-issue .k05-with-tulips .k05-photo{grid-area:1/2}
+.special-issue .k05-with-tulips blockquote p{font-size:1.15rem;line-height:1.48}
+@media screen and (max-width:660px){
+ .special-issue .k05-aside{display:block}
+ .special-issue .k05-aside .k05-photo{margin:0 auto 1.4rem}
+ .special-issue .k05-aside .k05-street{max-width:min(79%,15rem)}
+ .special-issue .k05-aside .k05-tulips{max-width:min(90%,20rem)}
+ .special-issue .k05-pair figcaption{font-size:.84rem;padding-left:.45rem}
+ .special-issue .k05-pair .k05-credit{font-size:.78rem}
+}
+@media print{
+ .special-issue figure.k05-photo{max-width:128mm;margin:5mm auto}
+ .special-issue .k05-photo.k05-tall{max-width:80mm}
+ .special-issue .k05-photo.k05-cover{max-width:105mm}
+ .special-issue .k05-photo.k05-cover.k05-tall{max-width:88mm}
+ .special-issue .k05-pair{max-width:121mm}
+ .special-issue .k05-aside{break-inside:avoid}
+ .special-issue .k05-photo figcaption{font-size:9pt}
+}
