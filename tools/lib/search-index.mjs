@@ -22,6 +22,9 @@ export const encodeSearchTerms = (termMap, documentCount) => {
 };
 
 export const decodeSearchTerms = payload => {
+  if (payload?.version === 3 && payload.termEncoding === 'pipe-v1' && typeof payload.terms === 'string') {
+    payload = { ...payload, terms: payload.terms.split('|') };
+  }
   if (payload?.version === 2) {
     if (!payload.terms || typeof payload.terms !== 'object' || Array.isArray(payload.terms)) {
       throw new Error('Некорректная таблица терминов search-index v2');

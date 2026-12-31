@@ -654,12 +654,18 @@ searchDocuments.forEach((item, documentId) => {
   }
 });
 const encodedSearch = encodeSearchTerms(searchTerms, searchDocuments.length);
+// Same triples and document IDs. Fall back to the regular array if a field
+// ever contains the separator. Empty suffixes and leading zeroes are valid.
+const packTerms = encodedSearch.terms.length > 0
+  && encodedSearch.terms.every(value => !String(value).includes('|'));
 const searchIndex = {
   version: 3,
   generatedAt: site.buildDate,
   postingWidth: encodedSearch.postingWidth,
   documents: searchDocuments.map(({ _text, ...item }) => item),
-  terms: encodedSearch.terms
+  ...(packTerms
+    ? { termEncoding: 'pipe-v1', terms: encodedSearch.terms.join('|') }
+    : { terms: encodedSearch.terms })
 };
 const searchByUrl = new Map(searchDocuments.map(item => [item.url, item]));
 
@@ -767,6 +773,10 @@ for (const file of listHtmlFiles(ROOT)) {
     html = html.replace(/<script defer src="\/assets\/js\/site\.js/, `<script defer src="/assets/js/review-label.js?v=${site.version}"></script><script defer src="/assets/js/site.js`);
   }
   html = html.replace(/(\/assets\/js\/review-label\.js\?v=)[^"']+/g, `$1${reviewLabelAssetVersion(site.version)}`);
+  // Keep the site release version. A separate cache key selects the reader
+  // that also understands packed terms in the search and archive views.
+  html = html.replace(/(\/assets\/js\/search-core\.js\?v=)[^"']+/g,
+    (_, prefix) => prefix + site.version + '&amp;terms=1');
   write(file, syncHostingMeta(html, cspForFile(file)));
 }
 

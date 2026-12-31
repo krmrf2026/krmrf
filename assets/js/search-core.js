@@ -49,6 +49,9 @@
   };
 
   const decodeEntries = payload => {
+    if (payload?.version === 3 && payload.termEncoding === 'pipe-v1' && typeof payload.terms === 'string') {
+      payload = { ...payload, terms: payload.terms.split('|') };
+    }
     if (payload?.version === 2 && payload.terms && typeof payload.terms === 'object' && !Array.isArray(payload.terms)) return Object.entries(payload.terms);
     if (payload?.version !== 3 || !Array.isArray(payload.terms)) throw new Error('Некорректный формат поискового индекса');
     const width = Number(payload.postingWidth);

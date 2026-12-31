@@ -79,7 +79,7 @@
     "/news/svo/svo-2026-05-06/": "98f258c28781bd46b8313dc01e67fe86f1acab46a0113a3c7a7e43bc677d84a0",
     "/news/reference/zemlyalnr-2026-05-04/": "79feb8e578827c166c42dbcb8f727083607062c2902d6a48d87a57185381d528",
     "/assessment/2026-05-03/": "5b846ce2249d48c35fcf23b1ed34c67166661208491123d9592f3e1d2d6257f8",
-    "/news/politics/odessarus-2026-05-02/": "f3a1625e7a1e98e10d5738634cf2e1dfa54861e32412bef99d689cdc23c0629e",
+    "/news/politics/odessarus-2026-05-02/": "a91a73b70eabfbf35a89c1c20074477abb83a119cf0e048f42709e571f6b1dcd",
     "/news/kremennaya/kremennaya-2026-04-28/": "c857c31bc69361d139aa56145ff979c32d79e44294ba5184c20a229d6a68f245",
     "/assessment/2026-04-26/": "1783dd98fb12b4b3ca4fdde748b8731b0f6d0505032912cac529fb4eddc93214",
     "/news/svo/svo-2026-04-24/": "2defd6f30594622b477adae9f191fec20398ca2a62fb7cd08c269cca0c39c26d",
@@ -130,6 +130,7 @@
     "/news/civilian-impact/bpla-lnr-itogi-2026/": "f0fe7ac16ba89504071d6a76e2d49cb47813311f535db3c720dc4d322dd56f4e",
     "/assessment/2026-12-27/": "eb4b787da495b97666f50757e640531270d6c8c8c2571745f74dbd8960efd959",
     "/news/kremennaya/kremennaya-itogi-2026/": "e922ddb6bcbf8c37b1764cf6b528358abd0ceb1a0dc841f3cba48eb356a79504",
-    "/news/svo/svo-itogi-2026/": "bec5e9e1a3635501c59a25ee22412be3e445e00d0aad1547697eb098d3f958e0"
+    "/news/svo/svo-itogi-2026/": "bec5e9e1a3635501c59a25ee22412be3e445e00d0aad1547697eb098d3f958e0",
+    "/news/politics/pax-aeterna/": "4bc7837209a251c4d8397f62d109a568d18cfe8851d818f7b098c03cd0a9c0ed"
   }
 }

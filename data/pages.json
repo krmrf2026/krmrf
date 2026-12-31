@@ -3824,5 +3824,32 @@
     ],
     "datePublished": "2026-12-31",
     "dateModified": "2026-12-31"
+  },
+  {
+    "id": "pax-aeterna",
+    "type": "article",
+    "schemaType": "Article",
+    "title": "Pax Aeterna: мирное соглашение между Россией и Украиной",
+    "seoTitle": "Pax Aeterna: мирное соглашение между Россией и Украиной",
+    "seoDescription": "Как прекратить боевые действия, если спор о границах остаётся? Проект KRM РФ о Донбассе, нейтралитете, выборах, гарантиях безопасности и возвращении домой.",
+    "url": "/news/politics/pax-aeterna/",
+    "section": "politics",
+    "datePublished": "2026-12-31",
+    "dateModified": "2026-12-31",
+    "status": null,
+    "excerpt": "Как прекратить боевые действия, если спор о границах остаётся? О Донбассе, нейтралитете, выборах, гарантиях безопасности и праве семьи вернуться домой.",
+    "image": "/assets/img/news/politics/pax-aeterna/cover.webp",
+    "imageAlt": "Зимним вечером девочка открывает калитку. По снегу к ней тянутся следы. В открытой двери дома горит тёплый свет.",
+    "locations": [
+      "Донбасс",
+      "Кременная"
+    ],
+    "topics": [
+      "history",
+      "civilian-impact"
+    ],
+    "home": {
+      "important": 1
+    }
   }
 ]

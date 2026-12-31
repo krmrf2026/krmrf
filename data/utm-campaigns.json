@@ -154,7 +154,8 @@
     "lnr-itogi-2026": "lnr-itogi-2026",
     "bpla-lnr-itogi-2026": "bpla-lnr-itogi-2026",
     "kremennaya-itogi-2026": "kremennaya-itogi-2026",
-    "svo-itogi-2026": "svo-itogi-2026"
+    "svo-itogi-2026": "svo-itogi-2026",
+    "pax-aeterna": "pax-aeterna"
   },
   "notes": "Existing campaigns preserve the previous generator URL slug. New publication campaigns use immutable metadata id. Keep old ids and overrides after URL changes."
 }

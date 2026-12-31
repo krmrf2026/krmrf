@@ -3171,6 +3171,46 @@
       "sourceSha256": "ff1105a0dead9e10c1f2f9a2e6d49055de722844b91ef7d121bc11cfec7ca6c9",
       "derivedSha256": "483515d068d1accf038532df0f8e9508d9fcd61e7b9ed12dbe91f2001c8cb738"
     },
+    "assets/img/derived/news/politics/pax-aeterna/camp-david-480.webp": {
+      "source": "assets/img/news/politics/pax-aeterna/camp-david.jpg",
+      "sourceSha256": "a2a454cfbfe46604aa0ab0eb2b47b5c7456ca6fca93c0191e3cc56efc5c8db83",
+      "derivedSha256": "e6e4068a6ce2db9fa3698425afec45e9dabba7bbbd3b9468e9fb7c0c894d2702"
+    },
+    "assets/img/derived/news/politics/pax-aeterna/cover-480.webp": {
+      "source": "assets/img/news/politics/pax-aeterna/cover.webp",
+      "sourceSha256": "8de93811e159c2a2a8affc8467bcb01453f89f0394ea97e1c042ea34e1137f41",
+      "derivedSha256": "abc033ab980956c1f712a039db9739ff5bec6b8aacf6a325fde10c3a97160c24"
+    },
+    "assets/img/derived/news/politics/pax-aeterna/cover-960.webp": {
+      "source": "assets/img/news/politics/pax-aeterna/cover.webp",
+      "sourceSha256": "8de93811e159c2a2a8affc8467bcb01453f89f0394ea97e1c042ea34e1137f41",
+      "derivedSha256": "9fa85c383aa96ba3431d45222f8a27cf1dd59d1ed6940206ea903b1a98f9f315"
+    },
+    "assets/img/derived/news/politics/pax-aeterna/dayton-480.webp": {
+      "source": "assets/img/news/politics/pax-aeterna/dayton.jpg",
+      "sourceSha256": "a7373bcb89a0ec7bc4ace63432dcaf7cc650c15d3665bf31fb1b375a0048c3d5",
+      "derivedSha256": "53f263c58e5c3228c4d7a70d5f740ad06e22fed8d7eb1a93b94da990935cfea6"
+    },
+    "assets/img/derived/news/politics/pax-aeterna/korea-480.webp": {
+      "source": "assets/img/news/politics/pax-aeterna/korea.jpg",
+      "sourceSha256": "55b58f662c6d9e9224e87e80079a76c37f2fa3daf409b4654a424932c75d2a91",
+      "derivedSha256": "ccb1366872e70efb1a6c7b864f91462c07063faaeb4a3942c7de110284712e9e"
+    },
+    "assets/img/derived/news/politics/pax-aeterna/korea-960.webp": {
+      "source": "assets/img/news/politics/pax-aeterna/korea.jpg",
+      "sourceSha256": "55b58f662c6d9e9224e87e80079a76c37f2fa3daf409b4654a424932c75d2a91",
+      "derivedSha256": "cd855353ff523ecade6cbe8d5ed1202b0275f4bd39057cf2cadfa87250c0f025"
+    },
+    "assets/img/derived/news/politics/pax-aeterna/peace-1979-480.webp": {
+      "source": "assets/img/news/politics/pax-aeterna/peace-1979.jpg",
+      "sourceSha256": "b82a3eb171161af129f0b9f09184feb710bef5bf329cc4c4c6a11e099e08eb31",
+      "derivedSha256": "b0413d34378735ff12cf048f0b15a2dc76519644700df1b745e16507f4b74374"
+    },
+    "assets/img/derived/news/politics/pax-aeterna/two-plus-four-480.webp": {
+      "source": "assets/img/news/politics/pax-aeterna/two-plus-four.jpg",
+      "sourceSha256": "f1d5d6189b0ee51df60df18c01281d97fa5527ff6422e37440848dc9ce82d7c4",
+      "derivedSha256": "75f41329dab4cfc18207d55fc6b5349bb9e0006faa3cef1aa301abe3d754abf0"
+    },
     "assets/img/derived/news/reference/beshoz-123-26-2026-07-04/cover-480.webp": {
       "source": "assets/img/news/reference/beshoz-123-26-2026-07-04/cover.webp",
       "sourceSha256": "ca42632070421a035fccf9b1ee6beb87e4d90fd9a1d2d993d97fac5886e50ced",
