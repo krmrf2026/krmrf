@@ -4191,6 +4191,116 @@
       "sourceSha256": "ce062c94bf9be2b82d7b85bfc642bda6cb5508177118ba98794c7e30eb4286bc",
       "derivedSha256": "efd8553cfe3070903df8fc120dfab765e9a04fde0e15aeb318d0d1bff4a40179"
     },
+    "assets/img/derived/news/svo/svo-itogi-2026/aleksandrovka-480.webp": {
+      "source": "assets/img/news/svo/svo-itogi-2026/aleksandrovka.webp",
+      "sourceSha256": "deafcc8faff68196dd63962ea7707e6a0ca1048085b49dc0b18563544dfda69d",
+      "derivedSha256": "ff118a8654252643474d8773a256123a8005b3379402578117f71ce684dbf0d9"
+    },
+    "assets/img/derived/news/svo/svo-itogi-2026/aleksandrovka-960.webp": {
+      "source": "assets/img/news/svo/svo-itogi-2026/aleksandrovka.webp",
+      "sourceSha256": "deafcc8faff68196dd63962ea7707e6a0ca1048085b49dc0b18563544dfda69d",
+      "derivedSha256": "d32f1af6577cbdf3ef84f922b00928858f45fce9c12730431b720ed0260d9175"
+    },
+    "assets/img/derived/news/svo/svo-itogi-2026/aleshki-480.webp": {
+      "source": "assets/img/news/svo/svo-itogi-2026/aleshki.webp",
+      "sourceSha256": "e828df94e19d2cb8a7483648e83ef69630c23fd9d0fede269e39d50c9a7583ad",
+      "derivedSha256": "b2b0893c3d46a941ecde16d10a0b4d5f3fb797ae2cd215b3d13f9f9ee2143b2f"
+    },
+    "assets/img/derived/news/svo/svo-itogi-2026/chernoe-more-480.webp": {
+      "source": "assets/img/news/svo/svo-itogi-2026/chernoe-more.webp",
+      "sourceSha256": "ff7dce6c263dc9725cfe084955b2d35091e57fad5027027a93aabcd1a60e8308",
+      "derivedSha256": "e8a6ee0b61339554f83a26111645649227a5e48280c54416eee3afc0634ac40a"
+    },
+    "assets/img/derived/news/svo/svo-itogi-2026/chernoe-more-960.webp": {
+      "source": "assets/img/news/svo/svo-itogi-2026/chernoe-more.webp",
+      "sourceSha256": "ff7dce6c263dc9725cfe084955b2d35091e57fad5027027a93aabcd1a60e8308",
+      "derivedSha256": "d183c2639ffae3a2df6d0bdca069d5ff8b64f816aba6d4f8b1caa5a94a7d0286"
+    },
+    "assets/img/derived/news/svo/svo-itogi-2026/cover-480.webp": {
+      "source": "assets/img/news/svo/svo-itogi-2026/cover.webp",
+      "sourceSha256": "277534aeb72f57f8d6298e3e2a8a9646aa599d53ac990384d3a098895c58b9cf",
+      "derivedSha256": "9eb00ce6e054332c7bb7fdce0ffb1a2f854ee4a6ec5b19115533d5edb395e4cb"
+    },
+    "assets/img/derived/news/svo/svo-itogi-2026/cover-960.webp": {
+      "source": "assets/img/news/svo/svo-itogi-2026/cover.webp",
+      "sourceSha256": "277534aeb72f57f8d6298e3e2a8a9646aa599d53ac990384d3a098895c58b9cf",
+      "derivedSha256": "01b849659caa61166c3878019d14e78545c6aa5c4e6523574b08a4df27cb204f"
+    },
+    "assets/img/derived/news/svo/svo-itogi-2026/depesha-480.webp": {
+      "source": "assets/img/news/svo/svo-itogi-2026/depesha.webp",
+      "sourceSha256": "b7c189d55f6b76e30d20fc54202cbe9ae819aea8e831d32134845b23a78c60ca",
+      "derivedSha256": "82331f775a93f62025075aa84f68b5d832d6cd42e8010cb2b07f9be7ea447bfd"
+    },
+    "assets/img/derived/news/svo/svo-itogi-2026/dobropolie-480.webp": {
+      "source": "assets/img/news/svo/svo-itogi-2026/dobropolie.webp",
+      "sourceSha256": "6b071826087328e7c7d2530219e23ac8847510813c160501b6bd57df22ecfcdb",
+      "derivedSha256": "ec24b455d275cb2f85eec6dfcedfc1cc13513fbcc66feea88c8a7b5686845160"
+    },
+    "assets/img/derived/news/svo/svo-itogi-2026/dobropolie-960.webp": {
+      "source": "assets/img/news/svo/svo-itogi-2026/dobropolie.webp",
+      "sourceSha256": "6b071826087328e7c7d2530219e23ac8847510813c160501b6bd57df22ecfcdb",
+      "derivedSha256": "6ea2dfe16abb729f6e537416c4ea4692337c71748dfc27c27824d3b14ac51de6"
+    },
+    "assets/img/derived/news/svo/svo-itogi-2026/grabovskoe-480.webp": {
+      "source": "assets/img/news/svo/svo-itogi-2026/grabovskoe.webp",
+      "sourceSha256": "c18a38bd67a7257924c51254959a6876dfb7a77318d8be4e0399b8c2ff6e1c71",
+      "derivedSha256": "e2daf27d4dff1760b5416d132f2d339e22ec570e7f30e244b37feee10123cf3c"
+    },
+    "assets/img/derived/news/svo/svo-itogi-2026/kharkov-480.webp": {
+      "source": "assets/img/news/svo/svo-itogi-2026/kharkov.webp",
+      "sourceSha256": "0bd4951dd202b8a89e93c96b9fc313f33543bb2d8bec3884515b80bfb82c12e7",
+      "derivedSha256": "bf976c143af5c6c976b15ca231e03451ad89031b445f0c9d2d59061b79f12773"
+    },
+    "assets/img/derived/news/svo/svo-itogi-2026/kharkov-960.webp": {
+      "source": "assets/img/news/svo/svo-itogi-2026/kharkov.webp",
+      "sourceSha256": "0bd4951dd202b8a89e93c96b9fc313f33543bb2d8bec3884515b80bfb82c12e7",
+      "derivedSha256": "f8965921dfff3b09a7c751d60a11cb447234b3016feabaef8cdb660154ebfd95"
+    },
+    "assets/img/derived/news/svo/svo-itogi-2026/konstantinovka-480.webp": {
+      "source": "assets/img/news/svo/svo-itogi-2026/konstantinovka.webp",
+      "sourceSha256": "630bbc4e1c3325c34140a9e7fbe4f9c20bd25e8968aa3420159fca2067d05ec1",
+      "derivedSha256": "e1823b61febc7a68ed9bba2e8049f102e83c03bd7ee62f1b2d85a4d4c58e2bec"
+    },
+    "assets/img/derived/news/svo/svo-itogi-2026/konstantinovka-960.webp": {
+      "source": "assets/img/news/svo/svo-itogi-2026/konstantinovka.webp",
+      "sourceSha256": "630bbc4e1c3325c34140a9e7fbe4f9c20bd25e8968aa3420159fca2067d05ec1",
+      "derivedSha256": "51db0d7336aa3cf7dea888c61ae9fd1b1790cb889cb4935d6d61c3cab2889eb4"
+    },
+    "assets/img/derived/news/svo/svo-itogi-2026/krasnyi-liman-480.webp": {
+      "source": "assets/img/news/svo/svo-itogi-2026/krasnyi-liman.webp",
+      "sourceSha256": "887425c74bbb1b122c5b9506bbfb2ad541ca3677ecadc8a2c1f2fc24edcb297d",
+      "derivedSha256": "c84c3a9650a0ab58dc90430de7465a897b35c0a07c834cb9f53d41560d0f49fb"
+    },
+    "assets/img/derived/news/svo/svo-itogi-2026/orehov-480.webp": {
+      "source": "assets/img/news/svo/svo-itogi-2026/orehov.webp",
+      "sourceSha256": "f3fcc18b537bc7074d7af203de779262f46c4520022f04e937a021752141d8fe",
+      "derivedSha256": "a4c8d5850f5aa7a135a1f32c6a57da74428fdfd42b6036ac9ff3b4d37d5f870d"
+    },
+    "assets/img/derived/news/svo/svo-itogi-2026/orehov-960.webp": {
+      "source": "assets/img/news/svo/svo-itogi-2026/orehov.webp",
+      "sourceSha256": "f3fcc18b537bc7074d7af203de779262f46c4520022f04e937a021752141d8fe",
+      "derivedSha256": "7acfb48aab53413ad1b01196c7fde59090cacabe8f7372b0765f325005bae9b3"
+    },
+    "assets/img/derived/news/svo/svo-itogi-2026/oskol-480.webp": {
+      "source": "assets/img/news/svo/svo-itogi-2026/oskol.webp",
+      "sourceSha256": "56ed6edef02a4a3116de9d02c3e8fe798492d70964fee0b72a64c7c225c0c31f",
+      "derivedSha256": "2b3a41206b3b052180d2450c594a069cd456853ec2c4de574adf234740c1874e"
+    },
+    "assets/img/derived/news/svo/svo-itogi-2026/oskol-960.webp": {
+      "source": "assets/img/news/svo/svo-itogi-2026/oskol.webp",
+      "sourceSha256": "56ed6edef02a4a3116de9d02c3e8fe798492d70964fee0b72a64c7c225c0c31f",
+      "derivedSha256": "62a40e7624319fdede9dc52e421f5424871f449922a1614702aa25af8ca38acd"
+    },
+    "assets/img/derived/news/svo/svo-itogi-2026/slavyansk-480.webp": {
+      "source": "assets/img/news/svo/svo-itogi-2026/slavyansk.webp",
+      "sourceSha256": "4ff11010e47a804ae3a9fd76a7168a0a09000570e8c05db6637c42aa6c86145b",
+      "derivedSha256": "9e7df88c77d95a3def9d01c2161a35785e028ed31f4380a3556349665f91a6b7"
+    },
+    "assets/img/derived/news/svo/svo-itogi-2026/zaporozhye-480.webp": {
+      "source": "assets/img/news/svo/svo-itogi-2026/zaporozhye.webp",
+      "sourceSha256": "d3bd5656d5429cc8304ffa7511e141dab4ce137450a63fd6eaf073b5e78dcd00",
+      "derivedSha256": "787baab58a3f3ba2e64532ee43d2e99297b9d1a4c31c1cf31824819864fbb2fd"
+    },
     "assets/img/derived/news/svo/vsy-2026-03-31/cover-480.webp": {
       "source": "assets/img/news/svo/vsy-2026-03-31/cover.webp",
       "sourceSha256": "eee995c5aee318d6c4a1422ff1154ceaad18fe7e2061bd8f2788990e4d09a3ab",
